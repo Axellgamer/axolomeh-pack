@@ -1,0 +1,828 @@
+dev/muted/waybound/content/PackValidator
+java/lang/Object
+<init>
+()V
+java/util/ArrayList
+dev/muted/waybound/content/PackValidator$Check
+issues
+Ljava/util/List;
+java/util/HashSet
+globalIds
+Ljava/util/Set;
+java/util/HashMap
+chapters
+Ljava/util/Map;
+types
+java/util/LinkedHashMap
+quests
+folderTitles
+folderAppearances
+questGroups
+java/util/Objects
+requireNonNull
+(Ljava/lang/Object;)Ljava/lang/Object;
+java/util/function/Predicate
+itemExists
+Ljava/util/function/Predicate;
+$
+java/lang/String
+schema
+id
+revision
+title
+journals
+reputation_groups
+chapter_text
+features
+settings
+fields
+(Lcom/google/gson/JsonObject;Ljava/lang/String;[Ljava/lang/String;)V
+dev/muted/waybound/content/BookOptions
+read
+(Lcom/google/gson/JsonObject;)Ldev/muted/waybound/content/BookOptions;
+java/lang/RuntimeException
+$.settings
+getMessage
+()Ljava/lang/String;
+makeConcatWithConstants
+(Ljava/lang/String;)Ljava/lang/String;
+error
+(Ljava/lang/String;Ljava/lang/String;)V
+com/google/gson/JsonObject
+has
+(Ljava/lang/String;)Z
+dev/muted/waybound/content/ChapterLanguages
+validate
+(Lcom/google/gson/JsonObject;)V
+java/io/IOException
+$.chapter_text
+java/lang/Exception
+get
+(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+$.journals
+object
+(Lcom/google/gson/JsonElement;Ljava/lang/String;)Lcom/google/gson/JsonObject;
+story
+bool
+(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;Z)Z
+enable at least one journal
+number
+(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;JJ)J
+dev/muted/waybound/content/ValidationResult
+(Ljava/util/List;)V
+(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+java/lang/Long
+text
+(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;Z)V
+array
+(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Lcom/google/gson/JsonArray;
+com/google/gson/JsonArray
+size
+()I
+(I)Ljava/lang/String;
+(I)Lcom/google/gson/JsonElement;
+count
+(Ljava/lang/String;)V
+subtitle
+ownership
+introduction
+completion
+tree
+quest_groups
+chapter_group
+journey
+appearance
+hidden_from_journal
+ftb_source_visibility
+ftb_source
+local
+hidden
+shown
+choice
+(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;
+milestoneRewards
+(Lcom/google/gson/JsonObject;Ljava/lang/String;)V
+treeArt
+unique
+party
+personal
+community
+java/util/Map
+putIfAbsent
+(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)V
+chapterFolder
+java/util/Set
+add
+(Ljava/lang/Object;)Z
+dev/muted/waybound/content/PackJson
+$.quests
+at most 8192 quests are supported
+readQuest
+(Lcom/google/gson/JsonElement;Ljava/lang/String;)V
+definitionCount
+I
+at most 65536 definitions, objectives and rewards are supported
+keySet
+()Ljava/util/Set;
+iterator
+()Ljava/util/Iterator;
+java/util/Iterator
+hasNext
+()Z
+next
+()Ljava/lang/Object;
+contains
+$.chapters
+validateLinks
+accept
+(Ldev/muted/waybound/content/PackValidator$Check;)Ljava/util/function/BiConsumer;
+dev/muted/waybound/content/QuestDialogue
+validateConditions
+(Lcom/google/gson/JsonArray;Ljava/util/Set;Ljava/util/function/BiConsumer;)V
+dev/muted/waybound/content/JourneyRules
+(Lcom/google/gson/JsonObject;Ljava/util/function/BiConsumer;Ljava/util/function/BiConsumer;)V
+com/google/gson/JsonElement
+isJsonObject
+getAsJsonObject
+(Ljava/lang/String;)Lcom/google/gson/JsonObject;
+milestones
+isJsonArray
+getAsJsonArray
+(Ljava/lang/String;)Lcom/google/gson/JsonArray;
+(Ljava/lang/String;I)Ljava/lang/String;
+()Lcom/google/gson/JsonObject;
+rewards
+At most 64 milestone rewards
+validateProviders
+(Lcom/google/gson/JsonArray;Ljava/lang/String;Z)V
+dev/muted/waybound/content/ChapterFolders
+requireEditable
+java/lang/IllegalArgumentException
+getAsString
+(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+equals
+shared chapter-group ID must use the same title and journal
+shared chapter-group ID must use the same icon
+at most 64 quest groups per chapter or type
+com/google/gson/JsonPrimitive
+isString
+isBlank
+length
+use a name of 1 to 128 characters
+background
+images
+background_mode
+pack_background
+shader
+dependency_lines
+lines
+curves
+flow
+fit
+tile
+image
+(Lcom/google/gson/JsonElement;Ljava/lang/String;Z)V
+at most 16384 decorative images per group
+java/lang/Math
+min
+(II)I
+resource
+model
+assembly_parts
+width
+height
+x
+y
+display_width
+display_height
+rotation
+color
+alpha
+hover
+click
+after_quest
+editor_only
+a machine layout requires a model anchor and a parts string
+dev/muted/waybound/content/MachinePattern
+parse
+(Ljava/lang/String;)Ljava/util/List;
+dev/muted/waybound/content/MapAnnotation
+itemModel
+expected an item model ID
+choose either an item model or a PNG texture
+indexOf
+(I)I
+substring
+textures/
+startsWith
+.png
+endsWith
+..
+(Ljava/lang/CharSequence;)Z
+use a resource-pack textures/...png ID; URLs and filesystem paths are unsupported
+expected 1 to 4096 characters
+type
+target
+page
+valid
+(Ljava/lang/String;Ljava/lang/String;)Z
+invalid chapter map destination
+quest
+only quest links have pages
+minImageOrigin
+(J)I
+getAsDouble
+()D
+java/lang/Double
+isFinite
+(D)Z
+expected an angle from 0 to below 360
+expected an angle
+icon
+shape
+frame
+frame_overlay
+icon_scale
+entity_icon_scale
+hide_dependency_lines
+hide_dependent_lines
+role
+none
+dev/muted/waybound/content/QuestPresentation
+ROLES
+apply
+()Ljava/util/function/IntFunction;
+java/util/List
+toArray
+(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+[Ljava/lang/String;
+of
+(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+isJsonPrimitive
+getAsJsonPrimitive
+(Ljava/lang/String;)Lcom/google/gson/JsonPrimitive;
+isNumber
+validScale
+(Ljava/lang/String;D)Z
+expected a finite tree size above 0 through 8
+expected an icon scale from 0.1 through 2
+square
+dev/muted/waybound/content/QuestShapes
+CHOICES
+choose a frame texture first
+custom
+custom shape requires a frame texture
+kind
+item
+texture
+sprite
+atlas
+entity
+deepCopy
+remove
+components
+dev/muted/waybound/content/ComponentData
+(Lcom/google/gson/JsonObject;)Ljava/util/List;
+minecraft:air
+test
+dev/muted/waybound/content/ValidationResult$Issue
+dev/muted/waybound/content/ValidationResult$Severity
+WARNING
+Ldev/muted/waybound/content/ValidationResult$Severity;
+(Ldev/muted/waybound/content/ValidationResult$Severity;Ljava/lang/String;Ljava/lang/String;)V
+:/
+invalid sprite resource
+guide_page
+guide
+expected a guide resource path
+ponder_item
+expected a non-empty item
+description
+hint
+chapter
+optional
+archived
+visibility
+dependency_visibility
+reveal_after_tasks
+repeat_on_claim
+latch_tasks
+sequential_tasks
+max_completable_dependants
+progression
+prerequisites
+objectives
+artwork
+position
+text_styles
+quest_group
+chapter_links
+difficulty
+recommended_level
+recommended_item
+announce_completion
+time_limit_seconds
+repeat_seconds
+max_repeats
+streak_period
+fail_on_death
+retry_delay_seconds
+minimum_objectives
+quest_points
+guild_points
+season_week
+map
+dialogue
+ignore_reward_blocking
+disable_toast
+hide_text_until_complete
+individual_rewards
+tags
+ftb_missing_item_tags
+ftb_missing_items
+ftb_missing_namespaces
+ftb_missing_scripts
+ftb_missing_targets
+ftb_item_repair
+ftb_preset_applied
+ftb_original
+ftb_locked
+ftb_simplified
+ftb_prior_gate
+ftb_placeholder
+dev/muted/waybound/importer/ImportChanges
+dev/muted/waybound/importer/FtbItemTagRepair
+savedTargets
+(Lcom/google/gson/JsonElement;)Ljava/util/Set;
+dev/muted/waybound/importer/FtbItemRestoration
+(Lcom/google/gson/JsonElement;)V
+savedTags
+savedNamespaces
+savedScripts
+savedItems
+dev/muted/waybound/content/QuestTags
+(Lcom/google/gson/JsonElement;)Ljava/util/List;
+linear
+flexible
+dev/muted/waybound/content/QuestMapTargets
+textStyles
+align
+fill
+left
+center
+right
+Expected dialogue object
+choices
+(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+use zero (off) or at least 60 seconds
+Only Player quests can grant personal quest points
+daily
+weekly
+Choose a repeat cooldown before setting a limit or streak
+Death can only fail manually started or accepted Player quests
+Enable a time limit or failure on death before setting a retry delay
+cooldown_seconds
+java/lang/Integer
+FTB reward-triggered repetition supports Player or Party progress without dialogue, journey or manual timing rules
+auto_claim
+disabled
+Automatic rewards on reward-triggered repeat quests require review; no repeat reset was substituted
+concealed
+details
+any
+matching
+choose exactly one chapter or quest type
+containsKey
+(Ljava/lang/Object;Ljava/lang/Object;)Z
+required chapter route must use the chapter's ownership
+
+easy
+moderate
+hard
+expert
+short
+medium
+long
+dev/muted/waybound/content/ChapterLinks
+(Lcom/google/gson/JsonObject;Ljava/util/Set;Ljava/util/Set;)V
+quest group must belong to this chapter or quest type
+java/util/LinkedHashSet
+mode
+minimum
+all
+at_least
+idValue
+(Lcom/google/gson/JsonElement;Ljava/lang/String;)Ljava/lang/String;
+objective
+on_quest_completion
+dev/muted/waybound/content/QuestDependencies
+(Ljava/lang/String;Ljava/lang/String;Z)V
+minimum belongs only to at_least mode
+isEmpty
+any requires at least one prerequisite
+at least one objective is required
+unavailable
+data
+guarantee_mob
+Guaranteed drops require Player progress sharing
+bonus_rewards
+java/lang/Boolean
+valueOf
+(Z)Ljava/lang/Boolean;
+(Ljava/lang/Boolean;)V
+stages
+Choose any N objectives only for quests without ordered tasks or stages
+waybound:energy_delivery
+Task Screen energy delivery requires Personal or Party ownership
+dev/muted/waybound/reward/RewardTables
+at most 256 resolved rewards per claim
+team_reward
+claim_group
+Single-claim team rewards require individual rewards with Player or Party progress
+(ZLjava/lang/String;)Ljava/lang/String;
+Every reward in a claim group must use the same team and automatic claim policy
+at most 64 distinct claim groups per quest
+validateEntitlements
+(Lcom/google/gson/JsonArray;Z)V
+dev/muted/waybound/content/PackValidator$Check$Quest
+copyOf
+(Ljava/util/Collection;)Ljava/util/List;
+(Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;Ljava/util/List;Ljava/util/Set;Ljava/util/Set;)V
+bold
+italic
+()Lcom/google/gson/JsonPrimitive;
+#[0-9a-fA-F]{6}
+matches
+expected #RRGGBB
+version
+stage
+entity_display
+label
+dev/muted/waybound/content/EntityDisplay
+(Ljava/lang/String;Lcom/google/gson/JsonElement;)Ljava/lang/String;
+exclude_from_claim_all
+enabled
+invisible
+waybound:have
+waybound:craft
+(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Set;
+waybound:item
+dev/muted/waybound/objective/ObjectiveTypes
+(Ljava/lang/String;Lcom/google/gson/JsonObject;)Ljava/util/List;
+random_bonus
+dev/muted/waybound/reward/RewardBundle
+randomBonus
+(Lcom/google/gson/JsonObject;)I
+invalid item reward amount or random bonus
+air cannot be a reward
+alternatives
+dev/muted/waybound/content/ItemAlternatives
+ids
+(Lcom/google/gson/JsonObject;)Ljava/util/Set;
+(Ljava/lang/String;)Ldev/muted/waybound/objective/ObjectiveTypes$Type;
+dev/muted/waybound/reward/BuiltinRewardRules
+supports
+(Ljava/lang/String;Lcom/google/gson/JsonObject;)V
+waybound:command
+dev/muted/waybound/reward/CommandRewardRule
+waybound:loot_table
+entries
+reward
+waybound:xp
+waybound:levels
+points
+levels
+dev/muted/waybound/api/WayboundAddons
+definition
+(Ljava/lang/String;Z)Ldev/muted/waybound/api/WayboundAddons$Definition;
+dev/muted/waybound/api/WayboundAddons$Definition
+(Lcom/google/gson/JsonObject;Z)Ljava/util/List;
+values
+()Ljava/util/Collection;
+java/util/Collection
+objectiveLinks
+onQuestCompletion
+objectiveIds
+path
+dependencies
+()Ljava/util/List;
+(Ljava/util/Collection;)V
+self dependency is forbidden
+owner
+()Ljava/util/function/Function;
+computeIfAbsent
+(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+(I)Ljava/lang/Integer;
+put
+java/util/ArrayDeque
+(Ljava/util/ArrayDeque;)Ljava/util/function/BiConsumer;
+forEach
+(Ljava/util/function/BiConsumer;)V
+removeFirst
+getOrDefault
+()Ljava/util/function/BiFunction;
+compute
+(Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+intValue
+expected object
+expected array
+()Lcom/google/gson/JsonArray;
+([Ljava/lang/Object;)Ljava/util/Set;
+unknown field; original value retained
+expected namespaced ID
+ID
+Ljava/util/regex/Pattern;
+java/util/regex/Pattern
+matcher
+(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+java/util/regex/Matcher
+invalid namespaced ID
+java/lang/ArithmeticException
+getAsBigDecimal
+()Ljava/math/BigDecimal;
+java/math/BigDecimal
+longValueExact
+()J
+java/lang/NumberFormatException
+(JJ)Ljava/lang/String;
+isBoolean
+expected boolean
+getAsBoolean
+, 
+join
+(Ljava/lang/CharSequence;[Ljava/lang/CharSequence;)Ljava/lang/String;
+text is required
+text must fit 8192 characters and required text cannot be blank
+dev/muted/waybound/content/QuestTextValue
+rich
+(Lcom/google/gson/JsonElement;)Z
+readable
+(Lcom/google/gson/JsonElement;)Ljava/lang/String;
+expected bounded display text, colour, styles and translations
+translate
+fallback
+expected text up to 8192 characters
+expected literal text or an object with a nonempty translate key
+ERROR
+$.quests[
+dev/muted/waybound/content/ValidationResult$Kind
+CONTENT
+Ldev/muted/waybound/content/ValidationResult$Kind;
+STRUCTURE
+(Ldev/muted/waybound/content/ValidationResult$Severity;Ljava/lang/String;Ljava/lang/String;Ldev/muted/waybound/content/ValidationResult$Kind;)V
+Signature
+Ljava/util/function/Predicate<Ljava/lang/String;>;
+Ljava/util/List<Ldev/muted/waybound/content/ValidationResult$Issue;>;
+Ljava/util/Set<Ljava/lang/String;>;
+Ljava/util/Map<Ljava/lang/String;Ljava/lang/String;>;
+Ljava/util/Map<Ljava/lang/String;Ldev/muted/waybound/content/PackValidator$Check$Quest;>;
+Ljava/util/Map<Ljava/lang/String;Lcom/google/gson/JsonElement;>;
+(Ljava/util/function/Predicate;)V
+Code
+LineNumberTable
+LocalVariableTable
+this
+Ldev/muted/waybound/content/PackValidator$Check;
+LocalVariableTypeTable
+(Ljava/util/function/Predicate<Ljava/lang/String;>;)V
+run
+(Lcom/google/gson/JsonObject;)Ldev/muted/waybound/content/ValidationResult;
+bad
+Ljava/lang/RuntimeException;
+ex
+Ljava/lang/Exception;
+Z
+Lcom/google/gson/JsonObject;
+Ljava/lang/String;
+i
+folder
+pack
+chapterList
+Lcom/google/gson/JsonArray;
+typeList
+questList
+StackMapTable
+at
+m
+Lcom/google/gson/JsonElement;
+collection
+j
+Ljava/lang/IllegalArgumentException;
+journal
+group
+gid
+identity
+previous
+previousAppearance
+name
+Lcom/google/gson/JsonPrimitive;
+parent
+parentId
+list
+specification
+location
+p
+angle
+D
+w
+J
+h
+value
+placed
+art
+key
+problem
+a
+subject
+invalid
+pos
+issue
+c
+seconds
+repeat
+link
+ref
+targets
+prePath
+links
+seen
+goal
+entry
+eligible
+row
+policy
+team
+claimGroup
+valueReward
+o
+individualRewards
+timer
+repeating
+death
+groupPolicies
+claimGroups
+Ljava/util/HashSet;
+Ljava/util/List<Ljava/lang/String;>;
+Ljava/util/Set<Ldev/muted/waybound/content/QuestDependencies;>;
+Ljava/util/HashSet<Ljava/lang/String;>;
+style
+styles
+t
+bonus
+alternative
+itemId
+leaf
+e
+amount
+Ldev/muted/waybound/content/PackValidator$Check$Quest;
+Ldev/muted/waybound/content/QuestDependencies;
+dependency
+child
+pending
+dependents
+ready
+Ljava/util/ArrayDeque;
+Ljava/util/Map<Ljava/lang/String;Ljava/lang/Integer;>;
+Ljava/util/Map<Ljava/lang/String;Ljava/util/List<Ljava/lang/String;>;>;
+Ljava/util/ArrayDeque<Ljava/lang/String;>;
+allowed
+known
+result
+max
+content
+translation
+required
+message
+lambda$validateLinks$3
+(Ljava/lang/String;Ljava/lang/Integer;)V
+Ljava/lang/Integer;
+lambda$validateLinks$2
+(Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/Integer;
+lambda$validateLinks$1
+(Ljava/util/ArrayDeque;Ljava/lang/String;Ljava/lang/Integer;)V
+lambda$validateLinks$0
+ignored
+lambda$appearance$1
+(I)[Ljava/lang/String;
+x$0
+lambda$appearance$0
+SourceFile
+PackValidator.java
+NestHost
+BootstrapMethods
+Invalid pack setting: 
+Invalid chapter language manifest: 
+$.chapters[]
+.id
+$.types[]
+$.quests[]
+chapter-group ID collides with another definition: 
+(Ljava/lang/Object;Ljava/lang/Object;)V
+.journey.milestones[]
+.rewards
+.chapter_group
+:
+.chapter_group.appearance
+.quest_groups
+.quest_groups[]
+.title
+.tree
+.background
+.images
+.images[]
+.assembly_parts
+.model
+.resource
+.hover
+.click
+.click.page
+.rotation
+.appearance
+(I)Ljava/lang/Object;
+.
+.frame
+.frame_overlay
+.icon
+.icon.components
+.icon.resource
+empty item icon 
+Missing display item . Using the automatic icon until the item is available.
+.guide_page
+.ponder_item
+Missing Ponder subject . Its preview will appear when the item is installed.
+.ftb_missing_targets
+.ftb_item_repair
+.ftb_missing_item_tags
+.ftb_missing_namespaces
+.ftb_missing_scripts
+.ftb_missing_items
+.tags
+.map
+.position
+.artwork
+.dialogue
+.dialogue.choices
+.dialogue.choices.rewards
+.quest_points
+.repeat_seconds
+.fail_on_death
+.retry_delay_seconds
+.repeat_on_claim
+.chapter
+unknown chapter 
+.ownership
+.type
+unknown quest type 
+.recommended_item
+Recommended item is not available: 
+.chapter_links
+.quest_group
+.prerequisites
+.quests[]
+duplicate prerequisite 
+.objectives[]
+duplicate objective prerequisite 
+.minimum
+.quests
+.objectives
+.minimum_objectives
+/
+.text_styles
+.color
+[]
+.entity_display
+.bonus_rewards
+duplicate local identity 
+.data
+.data.item
+unknown registered item 
+.data.alternatives
+.data.entries
+unsupported  provider ; original data retained
+missing objective  in 
+missing quest 
+mixed ownership dependency 
+required quest depends on optional quest 
+duplicate definition identity 
+expected integer in [, ]
+expected one of 
+..fallback
+dependency cycle blocks resolution for 
+java/lang/invoke/StringConcatFactory
+(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+java/lang/invoke/LambdaMetafactory
+metafactory
+(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+InnerClasses
+Check
+Issue
+Severity
+Quest
+dev/muted/waybound/objective/ObjectiveTypes$Type
+Type
+Definition
+Kind
+java/lang/invoke/MethodHandles$Lookup
+java/lang/invoke/MethodHandles
+Lookup

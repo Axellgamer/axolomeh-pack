@@ -1,0 +1,13 @@
+name = "Ice and Fire Fabric"
+filename = "IceAndFire-Fabric-26.3-1.0.13-beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c7c3eee9253fecfb81d49769369e537434784fa5"
+url = "https://edge.forgecdn.net/files/10324/557/IceAndFire-Fabric-26.3-1.0.13-beta.jar"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10324557
+project-id = 1757205

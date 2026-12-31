@@ -1,0 +1,18 @@
+{
+ "schemaVersion": 1,
+ "id": "axolomeh_data",
+ "version": "1.0.0",
+ "name": "Axolomeh Data (LevelZ gating)",
+ "description": "Data-only companion for the axolomeh pack. Adds LevelZ item requirements for modded weapons, armor and tools, and raises the LevelZ skill cap to 100.",
+ "authors": [
+  "Axellgamer"
+ ],
+ "license": "MIT",
+ "environment": "*",
+ "depends": {
+  "fabricloader": ">=0.20.0",
+  "minecraft": "26.3",
+  "java": ">=25",
+  "fabric-api": "*"
+ }
+}

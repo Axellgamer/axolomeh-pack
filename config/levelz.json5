@@ -1,3 +1,18 @@
 {
-  // LevelZ config (defaults + skill cap lives in axolomeh-data mod)
+  // LevelZ config for axolomeh (Fabric 26.3).
+  // Skill max levels are raised to 100 by the data pack in axolomeh-data-1.0.0.jar,
+  // so the 60+ endgame requirements are reachable.
+
+  // Keep the built-in vanilla restrictions and add the pack restrictions.
+  "restrictions": true,
+  "defaultRestrictions": true,
+
+  // Level curve settings.
+  "startPoints": 5,
+  "pointsPerLevel": 3,
+  "overallMaxLevel": 0,
+
+  // Anti-farm settings stay on.
+  "disableMobFarms": true,
+  "mobKillCount": 6
 }

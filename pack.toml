@@ -2,3 +2,13 @@ name = "axolomeh"
 author = "Axellgamer"
 version = "1.0.0"
 pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "43310f543a929fff12b1954f075ad5c48c6b83105fb3cb2bf28ce7e92cfd10da"
+
+[versions]
+minecraft = "26.3"
+fabric = "0.20.1"
+java = "25"

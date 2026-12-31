@@ -1,0 +1,455 @@
+java/util/HashMap
+<init>
+()V
+dev/muted/waybound/objective/ObjectiveTypes
+ALL
+Ljava/util/List;
+java/util/List
+iterator
+()Ljava/util/Iterator;
+java/util/Iterator
+hasNext
+()Z
+next
+()Ljava/lang/Object;
+dev/muted/waybound/objective/ObjectiveTypes$Type
+id
+()Ljava/lang/String;
+java/util/Map
+putIfAbsent
+(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+java/util/Collections
+unmodifiableMap
+(Ljava/util/Map;)Ljava/util/Map;
+java/lang/Integer
+makeConcatWithConstants
+(Ljava/lang/String;)Ljava/lang/String;
+(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+BY_ID
+Ljava/util/Map;
+get
+(Ljava/lang/Object;)Ljava/lang/Object;
+data
+com/google/gson/JsonObject
+getAsJsonObject
+(Ljava/lang/String;)Lcom/google/gson/JsonObject;
+count
+(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+com/google/gson/JsonElement
+getAsInt
+()I
+dev/muted/waybound/compat/CreateObjectives
+latches
+(Ljava/lang/String;)Z
+dev/muted/waybound/compat/IntegrationRules
+visit
+waybound:dimension
+waybound:biome
+waybound:location
+waybound:structure
+waybound:observation
+waybound:observation_entity
+waybound:location_box
+waybound:observation_predicate
+waybound:interaction
+java/util/Set
+of
+(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Set;
+contains
+(Ljava/lang/Object;)Z
+(Ljava/lang/String;)Ldev/muted/waybound/objective/ObjectiveTypes$Type;
+(Ljava/lang/Object;)Ljava/util/List;
+java/util/ArrayList
+java/util/HashSet
+(Ljava/util/Collection;)V
+key
+Ljava/lang/String;
+java/lang/String
+isEmpty
+add
+waybound:have
+waybound:item_tag
+waybound:item_filter
+waybound:xp_levels
+waybound:xp_points
+waybound:fluid
+(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Set;
+consume
+has
+com/google/gson/JsonPrimitive
+isBoolean
+consume must be true or false
+equals
+getAsBoolean
+XP points objectives require manual submission
+inventory_rule
+Item submission requires an explicit inventory_rule
+guarantee_mob
+guarantee_after
+isString
+getAsString
+length
+[a-z0-9_.-]+:[a-z0-9/._-]+
+matches
+minecraft:player
+Set a mob ID for the guaranteed drop
+integer
+(Lcom/google/gson/JsonObject;Ljava/lang/String;IILjava/util/List;)V
+alternatives
+components
+java/lang/Boolean
+valueOf
+(Z)Ljava/lang/Boolean;
+(Ljava/lang/Boolean;)V
+produced_only
+minecraft:air
+(Ljava/lang/String;)V
+item
+Guaranteed drops require a single plain item without submission or crafted-only counting
+waybound:stage
+game_stages
+stage
+gamestages:[a-z0-9_./-]{1,128}
+Expected a GameStages player stage
+waybound:energy_delivery
+max_input
+dev/muted/waybound/objective/EnergyBinding
+(Lcom/google/gson/JsonObject;Ljava/lang/String;)J
+java/lang/IllegalArgumentException
+java/lang/RuntimeException
+max_input must be an integer from 0 to 9223372036854775807
+fluid_components
+fluid_nbt
+fluid_component_match
+ftb_fluid_units
+(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+addAll
+(Ljava/util/Collection;)Z
+dev/muted/waybound/objective/FluidSubmissionRules
+validate
+(Lcom/google/gson/JsonObject;)Ljava/util/List;
+1000
+81000
+(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Set;
+toString
+ftb_fluid_units must be 1000 or 81000
+waybound:item_use
+dev/muted/waybound/content/ItemAlternatives
+ids
+(Lcom/google/gson/JsonObject;)Ljava/util/Set;
+getMessage
+component_match
+subset
+exact
+ftb_fuzzy
+heracles_subset
+(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Set;
+component_match must be subset, exact, ftb_fuzzy or heracles_subset
+component_match requires a components object (empty means item defaults)
+(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Set;
+produced_only must be boolean
+isJsonPrimitive
+Produced item counting cannot consume resources
+ftb_main
+ftb_all
+highest_all
+current_main
+current_all
+(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Set;
+inventory_rule must be ftb_main, ftb_all, highest_all, current_main or current_all
+expression
+Filter expression must be text
+dev/muted/waybound/content/ItemFilterRules
+parse
+(Ljava/lang/String;)Ldev/muted/waybound/content/ItemFilterRules$Node;
+waybound:kill
+min_champion_tier
+credit
+direct
+owned
+assists
+combat_support
+credit must be direct, owned, assists or combat_support
+waybound:advancement
+criterion
+criterion must be text of at most 256 characters
+waybound:dimension_transition
+from
+to
+(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+1
+Event objective count must be 1
+waybound:temperature
+temperature
+comparison
+dev/muted/waybound/objective/TemperatureRule
+Temperature count must be 1
+waybound:player_condition
+path
+value_type
+value
+dev/muted/waybound/objective/PlayerCondition
+x
+y
+z
+radius
+reach
+interaction
+reach must be interaction
+width
+height
+depth
+ignore_dimension
+(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/List;
+dev/muted/waybound/objective/SpatialRules
+validateBox
+observation_rule
+validateObservation
+(Lcom/google/gson/JsonElement;)Ljava/util/List;
+observation_rule is required
+interaction_rule
+dev/muted/waybound/objective/FtbInteraction
+interaction_rule must be an object
+keySet
+()Ljava/util/Set;
+maxCount
+(Ljava/lang/String;)I
+waybound:automatic
+Automatic count must be 1
+dev/muted/waybound/content/ComponentData
+waybound:guild_rank
+rank
+[a-z0-9_]{1,32}
+Choose a guild rank
+structure
+biome
+dev/muted/waybound/content/EntityDisplay
+supported
+#?
+
+ or #tag
+(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+dimension
+location
+location_box
+observation_predicate
+advancement
+observation
+observation_entity
+checkmark
+guild_rank
+interact_entity
+player_condition
+([Ljava/lang/Object;)Ljava/util/Set;
+indexOf
+(I)I
+substring
+(I)Ljava/lang/String;
+count must be 1 for this objective
+isNumber
+java/lang/ArithmeticException
+getAsBigDecimal
+()Ljava/math/BigDecimal;
+java/math/BigDecimal
+intValueExact
+(Ljava/lang/String;II)Ljava/lang/String;
+producedOnly
+(Lcom/google/gson/JsonObject;)Z
+Count matching items crafted or smelted by a player after the quest unlocks. Existing inventory does not count; produced items are not consumed.
+consumes
+Click Submit to contribute matching resources. Partial submissions are saved; only this player’s resources are consumed.
+current_
+startsWith
+Count currently held items
+Retain the highest matching count held by one player
+main
+endsWith
+main inventory
+inventory and equipment
+java/lang/Object
+have
+Have item
+chest
+Keep this amount in your inventory. Items are not consumed.
+t
+(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ldev/muted/waybound/objective/ObjectiveTypes$Type;
+item_tag
+Have item tag
+tag
+name_tag
+Keep this total amount of items from the tag in your inventory or offhand. Items are not consumed.
+item_filter
+Have matching items
+hopper
+Keep items matching the imported compound filter in inventory or offhand. Items are not consumed.
+craft
+Craft item
+crafting_table
+Craft this amount after this quest unlocks.
+xp_levels
+XP levels
+experience_bottle
+Reach this experience level, or enable manual submission to consume levels.
+xp_points
+Submit XP points
+Submit experience points manually. Partial submissions consume only the remaining requirement.
+kill
+Kill entity
+entity
+iron_sword
+Defeat this entity after the quest unlocks.
+Interact with entity
+villager_spawn_egg
+Right-click this entity within reach after the quest unlocks.
+Visit dimension
+obsidian
+Enter the selected dimension after unlocking.
+dimension_transition
+Change dimension
+ender_pearl
+Travel between the selected dimensions after unlocking. Blank origin or destination accepts any dimension.
+item_use
+Use item
+spyglass
+Right-click with the selected item after this quest unlocks.
+Visit biome
+grass_block
+Visit the selected biome after unlocking. Accepts a biome ID or #tag.
+Visit location
+compass
+Reach the coordinates within the radius, in this dimension.
+Visit area
+Enter the rectangular block area. The minimum corner is included; the far edge is excluded.
+Interact with target
+lever
+Right-click the matching block or entity within interaction reach.
+Observe target
+Keep a matching target in view within interaction reach for the required duration. Losing the target resets the timer.
+Find structure
+map
+Stand inside a generated structure after unlocking. Accepts a structure ID or #tag; no chunk generation scan.
+Advancement
+knowledge_book
+Earn the selected advancement. Previously earned advancements count.
+statistic
+Statistic
+paper
+Reach a lifetime vanilla Custom statistic, in its raw units (ticks, centimetres or count).
+Observe block
+block
+Look directly at the selected block within six blocks.
+Observe entity
+Look directly at the selected entity within interaction reach. Walls and nearer targets block the view.
+Thermoo temperature
+fire_charge
+Reach, exceed or fall below a temperature in Thermoo integer units. Exact matches are checked every tick.
+Player data condition
+comparator
+Advanced: read one server-owned player NBT value using an exact /compound/key path. No data is changed.
+Checkmark
+lime_dye
+The player clicks Check in the quest to acknowledge it.
+automatic
+Automatic
+Completes automatically when the quest unlocks. Used for information-only quests.
+custom
+Custom
+signal
+command_block
+A server addon or operator reports this signal. Never accepts client progress.
+Guild rank
+gold_ingot
+Join the Adventurers' Guild and reach this rank or higher.
+Stage
+A server addon/operator grants this namespaced stage through Waybound's API.
+fluid
+Have fluid
+water_bucket
+Count matching fluid in carried containers, in mB. Not consumed.
+energy_delivery
+Deliver energy
+observer
+Connect power to a Task Screen assigned to this task. Energy is consumed; the input limit applies to each transfer.
+energy
+Stored energy
+redstone
+Count stored energy in carried items. Not consumed.
+([Ljava/lang/Object;)Ljava/util/List;
+index
+()Ljava/util/Map;
+Signature
+Ljava/util/List<Ldev/muted/waybound/objective/ObjectiveTypes$Type;>;
+Ljava/util/Map<Ljava/lang/String;Ldev/muted/waybound/objective/ObjectiveTypes$Type;>;
+Code
+LineNumberTable
+LocalVariableTable
+type
+Ldev/muted/waybound/objective/ObjectiveTypes$Type;
+result
+LocalVariableTypeTable
+StackMapTable
+()Ljava/util/Map<Ljava/lang/String;Ldev/muted/waybound/objective/ObjectiveTypes$Type;>;
+label
+icon
+help
+target
+(Lcom/google/gson/JsonObject;)I
+objective
+Lcom/google/gson/JsonObject;
+latch
+(Ljava/lang/String;Lcom/google/gson/JsonObject;)Ljava/util/List;
+p
+Lcom/google/gson/JsonPrimitive;
+mob
+ex
+Ljava/lang/RuntimeException;
+match
+Lcom/google/gson/JsonElement;
+r
+c
+field
+rule
+e
+pattern
+errors
+allowed
+Ljava/util/Set;
+Ljava/util/List<Ljava/lang/String;>;
+Ljava/util/Set<Ljava/lang/String;>;
+(Ljava/lang/String;Lcom/google/gson/JsonObject;)Ljava/util/List<Ljava/lang/String;>;
+v
+n
+I
+d
+k
+min
+max
+(Lcom/google/gson/JsonObject;Ljava/lang/String;IILjava/util/List<Ljava/lang/String;>;)V
+ftbInventory
+inventoryHelp
+(Lcom/google/gson/JsonObject;)Ljava/lang/String;
+this
+Ldev/muted/waybound/objective/ObjectiveTypes;
+<clinit>
+SourceFile
+ObjectiveTypes.java
+NestMembers
+BootstrapMethods
+waybound:
+minecraft:
+unsupported objective provider 
+ must be a namespaced dimension ID
+unknown field 
+[a-z0-9_.-]+:[a-z0-9/._-]+
+choose a namespaced  ID
+ must be an integer from  to 
+ in . Party inventories are not added together. Items are not consumed.
+java/lang/invoke/StringConcatFactory
+(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+InnerClasses
+Type
+dev/muted/waybound/content/ItemFilterRules$Node
+Node
+java/lang/invoke/MethodHandles$Lookup
+java/lang/invoke/MethodHandles
+Lookup

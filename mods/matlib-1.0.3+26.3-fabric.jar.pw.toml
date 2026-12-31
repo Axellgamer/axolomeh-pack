@@ -1,0 +1,13 @@
+name = "MatLib"
+filename = "matlib-1.0.3+26.3-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "d94f81b54ab3db1b90696f123ec7b98628a56eafb689d8254b56ab2adc2847e6183944b8138775ce42d44805e85c6fcd216eba0c375c83406d2961901992376d"
+url = "https://cdn.modrinth.com/data/gnefBeV1/versions/VpRoxn7X/matlib-1.0.3%2B26.3-fabric.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "gnefBeV1"
+version = "VpRoxn7X"

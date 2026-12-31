@@ -1,0 +1,13 @@
+name = "ColorBlindness Client"
+filename = "colorblindnessclient-fabric-26.3-2.2.0.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "3e1e5a5d7edd1ada0c09a270d2df52150ec76535a3e5e9153f79e31fdb4fd7e6bf11a7cda2e33bce3f6825bcdfb3b78cb7d977b47bb171d6883c36cde38b39ae"
+url = "https://cdn.modrinth.com/data/rciVOhnS/versions/iBYJGkWt/colorblindnessclient-fabric-26.3-2.2.0.1.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "rciVOhnS"
+version = "iBYJGkWt"

@@ -1,0 +1,13 @@
+name = "Mythic Upgrades"
+filename = "mythicupgrades-fabric-26.3-5.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "9bb17d1b923dae2b77fa8f131c9aaf4d8f3196ff633f4847b7a6572b5c2f47aa9dbba832c8c51d412b0e371211257b18a1bee7e2f8bc36a5d4290322b50bf1d8"
+url = "https://cdn.modrinth.com/data/ERH7cFoy/versions/QE0FfpB5/mythicupgrades-fabric-26.3-5.1.1.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "ERH7cFoy"
+version = "QE0FfpB5"

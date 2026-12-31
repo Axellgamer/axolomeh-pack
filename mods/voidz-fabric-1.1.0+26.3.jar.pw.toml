@@ -1,0 +1,13 @@
+name = "VoidZ"
+filename = "voidz-fabric-1.1.0+26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "d92bb43c518779f4fba18f4bd60003aa4b0f8b627d1b778b5b6f1ea6a707de8e090ccc650beb0b2a69dd8a7757e26761fc6548d787514b15fb3ae027d8ff180f"
+url = "https://cdn.modrinth.com/data/OMiCHIwt/versions/Z1f5upAw/voidz-fabric-1.1.0%2B26.3.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "OMiCHIwt"
+version = "Z1f5upAw"

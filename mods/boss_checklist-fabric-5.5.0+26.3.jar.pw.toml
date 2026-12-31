@@ -1,0 +1,13 @@
+name = "Boss Checklist"
+filename = "boss_checklist-fabric-5.5.0+26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "ce8e5c9a0b528e4fafddfc0ae6a156377e60c9ff578aa8f3c180e98ee330851a4bc17d3ba796a31205470f765a946defc72dcae0e789bb531a52b99e3a891c5c"
+url = "https://cdn.modrinth.com/data/z1Dv56jq/versions/FpOWLlxl/boss_checklist-fabric-5.5.0%2B26.3.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "z1Dv56jq"
+version = "FpOWLlxl"

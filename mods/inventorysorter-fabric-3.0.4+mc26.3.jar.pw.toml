@@ -1,0 +1,13 @@
+name = "Inventory Sorting"
+filename = "inventorysorter-fabric-3.0.4+mc26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "80f767f9da35c3c0e95b6fe4fe02b0d00d0d847c585c78ef3f6860af2a5ac21becd247bf36b63e1747b42baf422813119230f556be26444e4455d871af4c878a"
+url = "https://cdn.modrinth.com/data/5ibSyLAz/versions/5xmlkxER/inventorysorter-fabric-3.0.4%2Bmc26.3.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "5ibSyLAz"
+version = "5xmlkxER"

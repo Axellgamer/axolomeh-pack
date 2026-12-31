@@ -1,0 +1,8 @@
+name = "Axolomeh Data (LevelZ gating)"
+filename = "axolomeh-data-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "f70c41cc948268639866a3294557a91ed51f9300cd3bc4d7edc60d6268874bfd46be389d999f1c6889fd4a2ff3d4445fc032996cbe2d43acc82e22bc031dcb6a"
+url = "https://raw.githubusercontent.com/Axellgamer/axolomeh-pack/main/data-mod/axolomeh-data-1.0.0.jar"

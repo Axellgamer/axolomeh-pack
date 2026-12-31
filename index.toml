@@ -1,0 +1,524 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/levelz.json5"
+hash = "55eaf4212dee2ea72831fc0b275b502929f004f2e19386213175b32488f44816"
+
+[[files]]
+file = "config/waybound/quests/pack.json"
+hash = "5fabe52af4d0801eab654da223ce9d81e54c2a17537f3309b7757fafca1b70c9"
+
+[[files]]
+file = "mods/ATi Structures Vanilla V1.4.7 (26.3).jar.pw.toml"
+hash = "9711a79ee3a6c989caf7cbacd722d228ef0f91fee2104f08a31359e6dfbb07a4"
+metafile = true
+
+[[files]]
+file = "mods/AxesAreWeapons-1.11.0-fabric-26.3.jar.pw.toml"
+hash = "54e830d3346f08dbe07bb35dd9dfc7e2b63412305ee5dd08dc435d42abb325c6"
+metafile = true
+
+[[files]]
+file = "mods/BadOptimizations-3.0.3-26.1-4.jar.pw.toml"
+hash = "a3846412fcea7c21dfe4cf73fe98dbda0a282e43b802f1b316b1d24a8b1be3b2"
+metafile = true
+
+[[files]]
+file = "mods/BellsAndWhistles-0.4.7.2+fly-mc26.3.jar.pw.toml"
+hash = "ffd84684a328149d8630c0254e0c7991197c84e3df7897d14e77943bcac7ad43"
+metafile = true
+
+[[files]]
+file = "mods/BetterF3-20.0.0-Fabric-26.3.jar.pw.toml"
+hash = "64c26ba13f2969735f370c08815aa36f5bbae207eb9f1a428719ec7641ac6f95"
+metafile = true
+
+[[files]]
+file = "mods/BlocksAndBogies-1.0.8.6+fly-mc26.3.jar.pw.toml"
+hash = "2a70daabd2b3e1f9956a1ad4533d8248383f8b3eb795688656a649a4c5593d86"
+metafile = true
+
+[[files]]
+file = "mods/Clumps-fabric-26.3-26.3.2.jar.pw.toml"
+hash = "5d1152f84fa7866fbc6ea2a5e2aa03fb39e7f87c37253128a0300eda68d1506f"
+metafile = true
+
+[[files]]
+file = "mods/Controlling-fabric-26.3-26.3.4.jar.pw.toml"
+hash = "161678886026a165179d87d5e7fe7ebb1716267e7216cbb156b896c02158cb1d"
+metafile = true
+
+[[files]]
+file = "mods/Copycats-CreateFly-26.3-v1.25.jar.pw.toml"
+hash = "4b14b3cdd075fbf398eef1994be6c9890af12c31d248a465e79bd909aeb0f2a4"
+metafile = true
+
+[[files]]
+file = "mods/CreateDieselGenerators-1.3.16.1+fly-mc26.3.jar.pw.toml"
+hash = "cda20e82dbe3c95fa539dce6bf24260debd3f060480ad4cf85c61a59ec28c0f9"
+metafile = true
+
+[[files]]
+file = "mods/ExplorersCompass-26.3-2.5.2-fabric.jar.pw.toml"
+hash = "7a7300efd53b16045dfcaf7308d8963466579c4497ef6c6b175cd1ea7a237c73"
+metafile = true
+
+[[files]]
+file = "mods/FarmersDelight-26.3-3.6.32+refabricated.jar.pw.toml"
+hash = "c1cb26d3009f96584318774d0f843a858346e4174c473077bc25f97f1824168c"
+metafile = true
+
+[[files]]
+file = "mods/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar.pw.toml"
+hash = "be164f172731718dac179d1e47beff93b84283b0da83b15bf4bb2880415a126f"
+metafile = true
+
+[[files]]
+file = "mods/GlitchCore-fabric-26.3-26.3.0.0.5.jar.pw.toml"
+hash = "d2218c362daddd04e6aa30a8d0f850badd4e1ad6b87122a731296e22c7340eb8"
+metafile = true
+
+[[files]]
+file = "mods/IceAndFire-Fabric-26.3-1.0.13-beta.jar.pw.toml"
+hash = "236d16ddc968670acdc126a9286eb995c889e3ca20927e83dd2de303c90c9dd1"
+metafile = true
+
+[[files]]
+file = "mods/ImmediatelyFast-Fabric-1.17.2+26.3.jar.pw.toml"
+hash = "73845837ad7fc9999ac61c62f918f3f67db37fb3f002624d199d773ddd5295e6"
+metafile = true
+
+[[files]]
+file = "mods/Kiwi-mc26.3-Fabric-26.3.3.jar.pw.toml"
+hash = "ee241e4c4b422ebe7d1d6447e4c14e0e6b773e9e83937b390aa78cfb8a804907"
+metafile = true
+
+[[files]]
+file = "mods/Ksyxis-1.4.6.jar.pw.toml"
+hash = "305627c00fb6e86b89587afc1684619aca350e7b18bde4550cb5027ac8c63ba0"
+metafile = true
+
+[[files]]
+file = "mods/MoogsStructureLib-fabric-26.3-4.1.1.jar.pw.toml"
+hash = "90bc83e0dacdfeceb9337e10007c948d6892391f335a17ddbd8961b7e9c47e25"
+metafile = true
+
+[[files]]
+file = "mods/MoogsVoyagerStructures-universal-1.21-5.2.1.jar.pw.toml"
+hash = "95ced58279a76af6e33a04cadbfafe0ae0d4eef2cefe3f61309899fb24e438cf"
+metafile = true
+
+[[files]]
+file = "mods/MouseTweaks-fabric-mc26.3-2.31.jar.pw.toml"
+hash = "0dbac700408ffae5a445855ad86d34c724e32b34e724003a05db398e577b90d7"
+metafile = true
+
+[[files]]
+file = "mods/NaturesCompass-26.3-2.5.1-fabric.jar.pw.toml"
+hash = "e4a4c835558e3c911d49074c9b4f8586bce2219ef5c1fe133ad87d4ae3e7c4ff"
+metafile = true
+
+[[files]]
+file = "mods/PlayerAnimationLibMerged-1.3.1+mc.26.x.jar.pw.toml"
+hash = "9159291d0d70367ca58bbbe3973e9e2bd3137f41dc1e079b182197f881605b26"
+metafile = true
+
+[[files]]
+file = "mods/PowerGrid-0.6.2.9+fly-mc26.3.jar.pw.toml"
+hash = "268c42a9fab706712200540d3c3e16280c929b2473003d9c2a2a32296fa92343"
+metafile = true
+
+[[files]]
+file = "mods/SNR.FLY-STABLE-1.5.1.jar.pw.toml"
+hash = "e660e2da95fe31c45b08cf709cd84571e1f9edc36d88045b5a0c70fc7df12ca9"
+metafile = true
+
+[[files]]
+file = "mods/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar.pw.toml"
+hash = "97ab3f0fd91d2e124580a6f21dec061e0ea8f81f5f5d8de8c1dd406685e6cc61"
+metafile = true
+
+[[files]]
+file = "mods/Searchables-fabric-26.3-1.0.3.jar.pw.toml"
+hash = "37b57f0a2ad91d3005cb173bc2914b2898f722b57205b8a55ee7c29e14c505d1"
+metafile = true
+
+[[files]]
+file = "mods/SereneSeasons-fabric-26.3-26.1.2.0.12.jar.pw.toml"
+hash = "ac4cbde8f40d6e3e75409edfcefe988b6457ffde91648ac87f70ba953bd2cd5e"
+metafile = true
+
+[[files]]
+file = "mods/SnowRealMagic-mc26.3-Fabric-26.3.7.jar.pw.toml"
+hash = "b898f1e8129cb0d9bd8ab8e2eda737f3bc5e674aeae3707798300b2c8b77ed4e"
+metafile = true
+
+[[files]]
+file = "mods/ToughAsNails-fabric-26.3-21.11.0.17.jar.pw.toml"
+hash = "08cd70cf056ec157650a09770212b53c5fbb55764f35c9e4a371742b2cc0864f"
+metafile = true
+
+[[files]]
+file = "mods/advancednetherite-fabric-2.4.4-26.3.jar.pw.toml"
+hash = "dbd19ba14e77fcd5b56ec88398297b4a4e200ce471a7eec4030c17daeb97a2db"
+metafile = true
+
+[[files]]
+file = "mods/adventurez-fabric-1.6.3+26.3.jar.pw.toml"
+hash = "61c7c2ef00f6d7bf4f567d132c2deb6a6bd03f0fada5503e01d0fe7f7cca920c"
+metafile = true
+
+[[files]]
+file = "mods/appleskin-fabric-mc26.3-3.0.10.jar.pw.toml"
+hash = "d473690ca6b28729b12540b4bf434d728df5d07c878570c00e2d2edca93d4bdd"
+metafile = true
+
+[[files]]
+file = "mods/archers-fabric-3.1.4+26.3.jar.pw.toml"
+hash = "bed42bd2354a758789ecd0743be083e4cff6bc2d95e5f7e614a01a8d23975c80"
+metafile = true
+
+[[files]]
+file = "mods/architectury-fabric-22.1.9.jar.pw.toml"
+hash = "1e528b074c73a21e6894530717626e1f6c141337a47ac685a878b190f40d4e9f"
+metafile = true
+
+[[files]]
+file = "mods/armor_model_api-fabric-1.1.2+26.3.jar.pw.toml"
+hash = "652a26efe57525fb6d00d6032328aeae7b0773f5f65ea6b7de9b14ad5b49a7db"
+metafile = true
+
+[[files]]
+file = "mods/axolomeh-data-1.0.0.jar.pw.toml"
+hash = "eb6c0f82fa7fe4dae32e15cd47e6976dec77ed0654a2559a430b0073e6527dc3"
+metafile = true
+
+[[files]]
+file = "mods/balm-fabric-26.3-26.3.0.4.jar.pw.toml"
+hash = "4a5ce8fc70b098f94d13557c676cbd0b33fcaa2a8cbc974ae91a735a2b2ee7cc"
+metafile = true
+
+[[files]]
+file = "mods/bettercombat-fabric-3.2.2+26.3.jar.pw.toml"
+hash = "5c62aaf0028758f41c4b856431e0498fe14a9fed234ed123dd9c46c30d8217a9"
+metafile = true
+
+[[files]]
+file = "mods/boss_checklist-fabric-5.5.0+26.3.jar.pw.toml"
+hash = "bf1d17cfd12a79092c4bba70313add3304b459342dd03854a970c8cb7ad4309a"
+metafile = true
+
+[[files]]
+file = "mods/bosses_of_mass_destruction-26.3-fabric-1.3.0.jar.pw.toml"
+hash = "bd6b34f6e4dab00b46d23d9ab5fe2452ce8795e44a1a7b8f395821e18b090397"
+metafile = true
+
+[[files]]
+file = "mods/bundle-api-fabric-5.0.0+26.3.jar.pw.toml"
+hash = "53204efbb29aeb099282a6ca1cfbc9f9c9b5483d65c8ba3010a1be030288a1fa"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric-mc26.3-0.4.2-alpha.0.134.jar.pw.toml"
+hash = "033c7e12a412702401126723e72ae8034f90c87669af5814dfa52f10c0fdc424"
+metafile = true
+
+[[files]]
+file = "mods/chat_heads-1.3.8-fabric-26.3.jar.pw.toml"
+hash = "2f592b568da96fa3921909bba7a29ba78da24a19175a58ae2a3fe514f45751f6"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config-fabric-26.3.172.jar.pw.toml"
+hash = "89d95853038638bf1ad51141ea868d634cba895c46b5d1d531f484828708cae0"
+metafile = true
+
+[[files]]
+file = "mods/collective-26.3.0-9.13.jar.pw.toml"
+hash = "e68763d608e21b11d4a8daad5cb74f7fade302aadc1874d70694d4221229dfda"
+metafile = true
+
+[[files]]
+file = "mods/colorblindnessclient-fabric-26.3-2.2.0.1.jar.pw.toml"
+hash = "e240ecf5b0e8ee3872e213b7facb648db3dc6af2a9d4e014c99eb72d818e0b31"
+metafile = true
+
+[[files]]
+file = "mods/craftingtweaks-fabric-26.3-26.3.0.2.jar.pw.toml"
+hash = "42655aa271d294e878d4b157ffc337c8c3c6f80f5c3f38d9c90f5a987fc55968"
+metafile = true
+
+[[files]]
+file = "mods/create-fly-26.3-6.0.9-3.jar.pw.toml"
+hash = "15ce90620e745a87f28d5fd44fe28dead6a487e3339fd7a47e6f5bcbb21d46a2"
+metafile = true
+
+[[files]]
+file = "mods/debugify-26.3.0.0.jar.pw.toml"
+hash = "8aad7d845a812382209036a13ed375506253367409e6c01d1f1237a83f5d94f3"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps-3.11.11+minecraft-26.3.0-fabric.jar.pw.toml"
+hash = "df92c839976def53c1df1886f9e5e9a19e3551c3c03a65face8fcb7e46258d6a"
+metafile = true
+
+[[files]]
+file = "mods/endrem-fabric-26.3-6.2.2.jar.pw.toml"
+hash = "372efe5b8f359e071039417503e72eae5f597acc44873d6218b30fe501f68619"
+metafile = true
+
+[[files]]
+file = "mods/enhancedblockentities-0.13.3+26.3-fabric.jar.pw.toml"
+hash = "a5093c729929193e2a2531cc910b4708d085d528012166777df31863ae4a22aa"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-fabric-1.12.3-mc26.3.jar.pw.toml"
+hash = "75717e6977fa4720caf10415e0cd1bbb8f2c5439db58a25486c6ebc0a36a18bf"
+metafile = true
+
+[[files]]
+file = "mods/epic-knights-26.3-fabric-10.19.jar.pw.toml"
+hash = "cf395102e80abf104a6240a7c0cf026f0f4f82c3fd2c2a0c51b70eeb036cca1d"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0.170.0+26.3.jar.pw.toml"
+hash = "3634b2a523acfe6fbbdaa18248b7cc4e6f7a9e66e736fdd8f9ab8499fb62fff7"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar.pw.toml"
+hash = "6183cf7db2a045ecf444bf04805bc270b5faa462795c364d66cf319bd034afb5"
+metafile = true
+
+[[files]]
+file = "mods/fallingleaves-2.0.9+26.3.jar.pw.toml"
+hash = "cd6b560a526446ea1bc617fddbf89edb62096543ee5b8f0c11d74af41f67293f"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-9.0.0-fabric.jar.pw.toml"
+hash = "f6554c5c173018a9c99d8daee0f54a7a3b52ebd0c846cf060a771f13d8982318"
+metafile = true
+
+[[files]]
+file = "mods/friendsandfoes-fabric-5.0.9+mc26.3.jar.pw.toml"
+hash = "84c9cadb3902bd0229fec132040798ffe053ce7c65ad7b9d233d823110480382"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-fabric-26.3-5.5.7.jar.pw.toml"
+hash = "1eee4f9be7b927c03a798a0e71ec4e283bbb74718910d03e527b74a6d931a208"
+metafile = true
+
+[[files]]
+file = "mods/graveyard-FABRIC-4.0.0+mc26.3.jar.pw.toml"
+hash = "9b8b31b20e55a3d071b626efd9c79361e7fa8a86c9cb361e2f641100ee035b77"
+metafile = true
+
+[[files]]
+file = "mods/inventorysorter-fabric-3.0.4+mc26.3.jar.pw.toml"
+hash = "49e1e2b1137a4219088fe87820962f7c27c56ad9bd795e24dbbfa855fc37ed90"
+metafile = true
+
+[[files]]
+file = "mods/jei-26.3-fabric-31.25.0.136.jar.pw.toml"
+hash = "d5e1308a277ea25a06dd0d855cb4338aab7c148d25ea4b4f7d8bf9fb85268e37"
+metafile = true
+
+[[files]]
+file = "mods/jewelry-fabric-2.5.2+26.3.jar.pw.toml"
+hash = "3b39f3bdc3b78bb7a172160666bf6a980be930564fdb9984933a8c52ca047731"
+metafile = true
+
+[[files]]
+file = "mods/krypton-0.3.2.jar.pw.toml"
+hash = "003b821e3505ad263c46cf06c6bb3fe3bb0f291cc16a9c613d37226fa061e1f1"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights-4.13.1+26.3.jar.pw.toml"
+hash = "93165ab0869d03ada8a39e4b77bea3d64d8569302945797748bf064dcbee0190"
+metafile = true
+
+[[files]]
+file = "mods/language-reload-1.7.8+26.3.jar.pw.toml"
+hash = "61c18095e4691f71d6f8cf6ff8985a03c160034e15db8e863fea690673d17b2d"
+metafile = true
+
+[[files]]
+file = "mods/levelz-fabric-2.1.0+26.3.jar.pw.toml"
+hash = "b3597ec11a313a0e7e17f2eb95ba8b4e747c7ff32d163933f7bc4fe892f7b856"
+metafile = true
+
+[[files]]
+file = "mods/libz-fabric-1.3.0+26.3.jar.pw.toml"
+hash = "27dfa79cad71674a6bf7be31e88e1610f692a8aabdc80deef5f58781f0a7a40f"
+metafile = true
+
+[[files]]
+file = "mods/lithium-fabric-0.26.6+mc26.3.jar.pw.toml"
+hash = "7a01b72a9946396f341d8844ae0cc8b5f2d233e7b422ba8feaef4c6f62687e59"
+metafile = true
+
+[[files]]
+file = "mods/matlib-1.0.3+26.3-fabric.jar.pw.toml"
+hash = "29f4a88e6cd36dbeb2e0591ea9fae15a2de053dc212e9b85068074b0832f639d"
+metafile = true
+
+[[files]]
+file = "mods/medievalweapons-fabric-1.8.2+26.3.jar.pw.toml"
+hash = "0c503441929ca82308d19b92bd65abe33f5789ef01b9407c0736d74c16187676"
+metafile = true
+
+[[files]]
+file = "mods/mezz_config-26.3-fabric-0.7.6.jar.pw.toml"
+hash = "adc32e72961ec26754cefe64b73788a71f4445f97b2226c410d063166b6fd431"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-fabric-5.29.1-build.2+mc26.3.jar.pw.toml"
+hash = "55d01a5b6653488cf57146d4af639abf1506de9d520b337fe6ef8c6a185d3803"
+metafile = true
+
+[[files]]
+file = "mods/modmenu-21.0.3.jar.pw.toml"
+hash = "bfdb18bab0113831da92c15bf04ccfb7c9747096c981e14f89c063e7c67dc386"
+metafile = true
+
+[[files]]
+file = "mods/moreculling-fabric-26.3-1.9.2.jar.pw.toml"
+hash = "2ccff247ca1a44426d4957b14f0387eb6702c64858c5c13ffb75416f3bc302a8"
+metafile = true
+
+[[files]]
+file = "mods/mythicupgrades-fabric-26.3-5.1.1.jar.pw.toml"
+hash = "1c70fdd397326ef943d67fc767e21eb5032ffda50a52bae6b11d71efd92346cf"
+metafile = true
+
+[[files]]
+file = "mods/naturalist-2.1.2-fabric-26.3.jar.pw.toml"
+hash = "9ec83c556d2ea7dd9a2dd0b7681c3f69867fd52ca2b41d883e5349b4d4172eea"
+metafile = true
+
+[[files]]
+file = "mods/paladins-fabric-3.1.4.1+26.3.jar.pw.toml"
+hash = "a296fa8bd5eadb6f54eb7400ff7c5c4679510ab3cd77d61d502da7cc28616f6a"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api-3.2.0+26.3.jar.pw.toml"
+hash = "e9aea86b6d4ce6d4145092c2e1a575322d5c520b26a3ebe9f52817190e5ad1c0"
+metafile = true
+
+[[files]]
+file = "mods/ranged_weapon_api-fabric-4.0.0+26.3.jar.pw.toml"
+hash = "26cdc8dea7aad00909cc91774cdc4e896c8f901e24c7ddf99057b743ef4f795f"
+metafile = true
+
+[[files]]
+file = "mods/realisticbees-26.3.0-5.1.jar.pw.toml"
+hash = "3d02f2961765f011983359d0c05001dfc17a9f99488280338761d8bb28aaf5d4"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options-fabric-2.2.9+mc26.3.jar.pw.toml"
+hash = "94aef19d95d692b089dfb512c91a5e18e9baa3159501732b7856e38ef6762f67"
+metafile = true
+
+[[files]]
+file = "mods/rogues-fabric-3.1.4.1+26.3.jar.pw.toml"
+hash = "ca874ef873f9f99bd6e0df8a6f51956dba95f23185ed0fc2f21658c9054323de"
+metafile = true
+
+[[files]]
+file = "mods/runes-fabric-1.3.2+26.3.jar.pw.toml"
+hash = "735a5714d2de9e738c8616ac08aca2a451d675fbf207e5900e220ad0d694744d"
+metafile = true
+
+[[files]]
+file = "mods/shogi-fabric-26.3-26.3.0.3.jar.pw.toml"
+hash = "6bffd97486247f4e57489d263f86458e1ba778e7c06e022cf5ff3ff6eda69037"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra-fabric-0.9.7+mc26.3.jar.pw.toml"
+hash = "d4c04ecc716f0a0b5f7c28ea5cf9ed540cd805e1b2bf27ff547c840bc65eb9e6"
+metafile = true
+
+[[files]]
+file = "mods/sodium-fabric-0.9.4+mc26.3.jar.pw.toml"
+hash = "56c23c43e11815323b88a108fa7f12e7fef2ebd232acb5a75e027a3da4c7e5ba"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered-fabric-1.5.5+26.3.jar.pw.toml"
+hash = "99e5ba304ffb2817664f15e819a680a83a0813d6a85dba151d89e3f38ebc77a3"
+metafile = true
+
+[[files]]
+file = "mods/spell_engine-fabric-1.10.9+26.3.jar.pw.toml"
+hash = "ccb57e96b360360e0fd8c451cebb48017fee2ceeebaf01fb0f17276fb7e615b4"
+metafile = true
+
+[[files]]
+file = "mods/spell_power-fabric-1.6.2+26.3.jar.pw.toml"
+hash = "eedf4064ee0e65e2abab7bf3697522f6209fc1d78253cbff0e519d0204f59b50"
+metafile = true
+
+[[files]]
+file = "mods/structure_pool_api-fabric-1.3.0+26.3.jar.pw.toml"
+hash = "05ac792eb027f370f30f3fdce25f806489c8e4f7aab04c7fd6c9dc31d44cfb7d"
+metafile = true
+
+[[files]]
+file = "mods/the-illusioner-1.6.1-26.3.jar.pw.toml"
+hash = "e5bb106ad2b58d865780c66d731c5abf422c310f3cd4de2b83625ef40dff3dc6"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack-fabric-26.3-11.4.8.jar.pw.toml"
+hash = "fbdb705642ce815c4cfda77908230d229c8644ee7064d27035b4edea5d3c12b9"
+metafile = true
+
+[[files]]
+file = "mods/trinkets-4.2.1+26.3.jar.pw.toml"
+hash = "861e781f576ef547e20f991f39c8c046a0bd023c7e43e22624f9976997048f0b"
+metafile = true
+
+[[files]]
+file = "mods/villagertradingplus-fabric-mc26.3-1.1.0.jar.pw.toml"
+hash = "bdf8069b1c75042f328d3acdb85cc43a25a0eab600d659d141e5ae4b9d744596"
+metafile = true
+
+[[files]]
+file = "mods/voidz-fabric-1.1.0+26.3.jar.pw.toml"
+hash = "d70f6baa7ced6486132fede08534c52a1bb45350ab63d24470aea1462d886318"
+metafile = true
+
+[[files]]
+file = "mods/waybound-3.3-mc26.3-neoforge-fabric.jar.pw.toml"
+hash = "7285b779120c8aae804047f0f5bbf7c5d9a971bad2931bac24e3ae0e6e0fe2d3"
+metafile = true
+
+[[files]]
+file = "mods/waystones-fabric-26.3-26.3.0.4.jar.pw.toml"
+hash = "4d0b7ee1eb2c2bc543d9f26b067e3f510650d43cec2b6bc933d4b1b09cafddb0"
+metafile = true
+
+[[files]]
+file = "mods/wizards-fabric-3.1.4+26.3.jar.pw.toml"
+hash = "b71d72e578ba99f094c6072def499ee124f60ecce40554885effc9e39f02fc7e"
+metafile = true
+
+[[files]]
+file = "mods/yet_another_config_lib_v3-3.9.12+26.3-fabric.jar.pw.toml"
+hash = "83203392b7d4b20c84358e097627c173cba16e81fb3028160efc9c6279b7efe4"
+metafile = true
+
+[[files]]
+file = "mods/zoomify-2.17.2+mc26.3-universal.jar.pw.toml"
+hash = "2ba5f63d8b36493af924d26e20a3a3812503153d7b70133d1cea175dcc5ea9b2"
+metafile = true

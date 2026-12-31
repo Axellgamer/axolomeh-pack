@@ -1,0 +1,13 @@
+name = "Copycats+ CreateFly Port"
+filename = "Copycats-CreateFly-26.3-v1.25.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "1b66f18a7e605bad9ebea8635788e99e96ac325c2d2097c57a27d5cfe3e12bb83759ffadb5e6c1650c59d12599bb1735048556ac70667c7d038c70d470ada0b5"
+url = "https://cdn.modrinth.com/data/3yqe09Ii/versions/xdrqml1s/Copycats-CreateFly-26.3-v1.25.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "3yqe09Ii"
+version = "xdrqml1s"

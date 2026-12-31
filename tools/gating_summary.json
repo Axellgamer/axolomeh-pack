@@ -1,0 +1,2039 @@
+{
+ "gated_items": 1267,
+ "bands": {
+  "early (1-20)": 487,
+  "mid (20-40)": 593,
+  "high (40-60)": 160,
+  "endgame (60+)": 27
+ },
+ "restriction_groups": 76,
+ "groups": [
+  {
+   "key": "agility_5_early_travel",
+   "skill": {
+    "agility": 5
+   },
+   "level": 5,
+   "count": 1,
+   "items": [
+    "travelersbackpack:standard"
+   ]
+  },
+  {
+   "key": "constitution_5_early_travel",
+   "skill": {
+    "constitution": 5
+   },
+   "level": 5,
+   "count": 3,
+   "items": [
+    "explorerscompass:explorerscompass",
+    "naturescompass:naturescompass",
+    "waystones:warp_stone"
+   ]
+  },
+  {
+   "key": "magic_10_early_runes",
+   "skill": {
+    "magic": 10
+   },
+   "level": 10,
+   "count": 2,
+   "items": [
+    "runes:arcane_stone",
+    "runes:crafting_altar"
+   ]
+  },
+  {
+   "key": "magic_10_eye_ledger",
+   "skill": {
+    "magic": 10
+   },
+   "level": 10,
+   "count": 15,
+   "items": [
+    "endrem:black_eye",
+    "endrem:cold_eye",
+    "endrem:corrupted_eye",
+    "endrem:cryptic_eye",
+    "endrem:cursed_eye",
+    "endrem:evil_eye",
+    "endrem:exotic_eye",
+    "endrem:guardian_eye",
+    "endrem:magical_eye",
+    "endrem:nether_eye",
+    "endrem:old_eye",
+    "endrem:rogue_eye",
+    "endrem:undead_eye",
+    "endrem:witch_eye",
+    "endrem:wither_eye"
+   ]
+  },
+  {
+   "key": "archery_20_medievalweapons",
+   "skill": {
+    "archery": 20
+   },
+   "level": 20,
+   "count": 2,
+   "items": [
+    "medievalweapons:long_bow",
+    "medievalweapons:recurve_bow"
+   ]
+  },
+  {
+   "key": "archery_20_rpg_series",
+   "skill": {
+    "archery": 20
+   },
+   "level": 20,
+   "count": 3,
+   "items": [
+    "archers:large_quiver",
+    "archers:medium_quiver",
+    "archers:small_quiver"
+   ]
+  },
+  {
+   "key": "defense_20_epic_knights",
+   "skill": {
+    "defense": 20
+   },
+   "level": 20,
+   "count": 120,
+   "items": [
+    "magistuarmory:bronze_buckler",
+    "magistuarmory:bronze_buckler_blocking",
+    "magistuarmory:bronze_ellipticalshield",
+    "magistuarmory:bronze_ellipticalshield_blocking",
+    "magistuarmory:bronze_heatershield",
+    "magistuarmory:bronze_heatershield_blocking",
+    "magistuarmory:bronze_kiteshield",
+    "magistuarmory:bronze_kiteshield_blocking",
+    "magistuarmory:bronze_pavese",
+    "magistuarmory:bronze_pavese_blocking",
+    "magistuarmory:bronze_rondache",
+    "magistuarmory:bronze_rondache_blocking",
+    "magistuarmory:bronze_roundshield",
+    "magistuarmory:bronze_roundshield_blocking",
+    "magistuarmory:bronze_tartsche",
+    "magistuarmory:bronze_tartsche_blocking",
+    "magistuarmory:chainmail_boots",
+    "magistuarmory:chainmail_chestplate",
+    "magistuarmory:chainmail_helmet",
+    "magistuarmory:chainmail_horse_armor",
+    "magistuarmory:chainmail_leggings",
+    "magistuarmory:copper_buckler",
+    "magistuarmory:copper_buckler_blocking",
+    "magistuarmory:copper_ellipticalshield",
+    "magistuarmory:copper_ellipticalshield_blocking",
+    "magistuarmory:copper_heatershield",
+    "magistuarmory:copper_heatershield_blocking",
+    "magistuarmory:copper_kiteshield",
+    "magistuarmory:copper_kiteshield_blocking",
+    "magistuarmory:copper_pavese",
+    "magistuarmory:copper_pavese_blocking",
+    "magistuarmory:copper_rondache",
+    "magistuarmory:copper_rondache_blocking",
+    "magistuarmory:copper_roundshield",
+    "magistuarmory:copper_roundshield_blocking",
+    "magistuarmory:copper_tartsche",
+    "magistuarmory:copper_tartsche_blocking",
+    "magistuarmory:iron_buckler",
+    "magistuarmory:iron_buckler_blocking",
+    "magistuarmory:iron_ellipticalshield",
+    "magistuarmory:iron_ellipticalshield_blocking",
+    "magistuarmory:iron_heatershield",
+    "magistuarmory:iron_heatershield_blocking",
+    "magistuarmory:iron_kiteshield",
+    "magistuarmory:iron_kiteshield_blocking",
+    "magistuarmory:iron_pavese",
+    "magistuarmory:iron_pavese_blocking",
+    "magistuarmory:iron_rondache",
+    "magistuarmory:iron_rondache_blocking",
+    "magistuarmory:iron_roundshield",
+    "magistuarmory:iron_roundshield_blocking",
+    "magistuarmory:iron_tartsche",
+    "magistuarmory:iron_tartsche_blocking",
+    "magistuarmory:leather_strip",
+    "magistuarmory:steel_buckler",
+    "magistuarmory:steel_buckler_blocking",
+    "magistuarmory:steel_chainmail",
+    "magistuarmory:steel_ellipticalshield",
+    "magistuarmory:steel_ellipticalshield_blocking",
+    "magistuarmory:steel_heatershield",
+    "magistuarmory:steel_heatershield_blocking",
+    "magistuarmory:steel_kiteshield",
+    "magistuarmory:steel_kiteshield_blocking",
+    "magistuarmory:steel_pavese",
+    "magistuarmory:steel_pavese_blocking",
+    "magistuarmory:steel_rondache",
+    "magistuarmory:steel_rondache_blocking",
+    "magistuarmory:steel_roundshield",
+    "magistuarmory:steel_roundshield_blocking",
+    "magistuarmory:steel_tartsche",
+    "magistuarmory:steel_tartsche_blocking",
+    "magistuarmory:stone_buckler",
+    "magistuarmory:stone_buckler_blocking",
+    "magistuarmory:stone_ellipticalshield",
+    "magistuarmory:stone_ellipticalshield_blocking",
+    "magistuarmory:stone_heatershield",
+    "magistuarmory:stone_heatershield_blocking",
+    "magistuarmory:stone_kiteshield",
+    "magistuarmory:stone_kiteshield_blocking",
+    "magistuarmory:stone_pavese",
+    "magistuarmory:stone_pavese_blocking",
+    "magistuarmory:stone_rondache",
+    "magistuarmory:stone_rondache_blocking",
+    "magistuarmory:stone_roundshield",
+    "magistuarmory:stone_roundshield_blocking",
+    "magistuarmory:stone_tartsche",
+    "magistuarmory:stone_tartsche_blocking",
+    "magistuarmory:tin_buckler",
+    "magistuarmory:tin_buckler_blocking",
+    "magistuarmory:tin_ellipticalshield",
+    "magistuarmory:tin_ellipticalshield_blocking",
+    "magistuarmory:tin_heatershield",
+    "magistuarmory:tin_heatershield_blocking",
+    "magistuarmory:tin_kiteshield",
+    "magistuarmory:tin_kiteshield_blocking",
+    "magistuarmory:tin_pavese",
+    "magistuarmory:tin_pavese_blocking",
+    "magistuarmory:tin_rondache",
+    "magistuarmory:tin_rondache_blocking",
+    "magistuarmory:tin_roundshield",
+    "magistuarmory:tin_roundshield_blocking",
+    "magistuarmory:tin_tartsche",
+    "magistuarmory:tin_tartsche_blocking",
+    "magistuarmory:wood_buckler",
+    "magistuarmory:wood_buckler_blocking",
+    "magistuarmory:wood_ellipticalshield",
+    "magistuarmory:wood_ellipticalshield_blocking",
+    "magistuarmory:wood_heatershield",
+    "magistuarmory:wood_heatershield_blocking",
+    "magistuarmory:wood_kiteshield",
+    "magistuarmory:wood_kiteshield_blocking",
+    "magistuarmory:wood_pavese",
+    "magistuarmory:wood_pavese_blocking",
+    "magistuarmory:wood_rondache",
+    "magistuarmory:wood_rondache_blocking",
+    "magistuarmory:wood_roundshield",
+    "magistuarmory:wood_roundshield_blocking",
+    "magistuarmory:wood_tartsche",
+    "magistuarmory:wood_tartsche_blocking",
+    "magistuarmory:woolen_fabric"
+   ]
+  },
+  {
+   "key": "defense_20_rpg_series",
+   "skill": {
+    "defense": 20
+   },
+   "level": 20,
+   "count": 56,
+   "items": [
+    "archers:archer_armor_chest",
+    "archers:archer_armor_feet",
+    "archers:archer_armor_head",
+    "archers:archer_armor_legs",
+    "archers:ranger_armor_chest",
+    "archers:ranger_armor_feet",
+    "archers:ranger_armor_head",
+    "archers:ranger_armor_legs",
+    "paladins:crusader_armor_chest",
+    "paladins:crusader_armor_feet",
+    "paladins:crusader_armor_head",
+    "paladins:crusader_armor_legs",
+    "paladins:paladin_armor_chest",
+    "paladins:paladin_armor_feet",
+    "paladins:paladin_armor_head",
+    "paladins:paladin_armor_legs",
+    "paladins:priest_robe_chest",
+    "paladins:priest_robe_feet",
+    "paladins:priest_robe_head",
+    "paladins:priest_robe_legs",
+    "paladins:prior_robe_chest",
+    "paladins:prior_robe_feet",
+    "paladins:prior_robe_head",
+    "paladins:prior_robe_legs",
+    "rogues:assassin_armor_chest",
+    "rogues:assassin_armor_feet",
+    "rogues:assassin_armor_head",
+    "rogues:assassin_armor_legs",
+    "rogues:berserker_armor_chest",
+    "rogues:berserker_armor_feet",
+    "rogues:berserker_armor_head",
+    "rogues:berserker_armor_legs",
+    "rogues:rogue_armor_chest",
+    "rogues:rogue_armor_feet",
+    "rogues:rogue_armor_head",
+    "rogues:rogue_armor_legs",
+    "rogues:warrior_armor_chest",
+    "rogues:warrior_armor_feet",
+    "rogues:warrior_armor_head",
+    "rogues:warrior_armor_legs",
+    "wizards:arcane_robe_chest",
+    "wizards:arcane_robe_feet",
+    "wizards:arcane_robe_head",
+    "wizards:arcane_robe_legs",
+    "wizards:fire_robe_chest",
+    "wizards:fire_robe_feet",
+    "wizards:fire_robe_head",
+    "wizards:fire_robe_legs",
+    "wizards:frost_robe_chest",
+    "wizards:frost_robe_feet",
+    "wizards:frost_robe_head",
+    "wizards:frost_robe_legs",
+    "wizards:wizard_robe_chest",
+    "wizards:wizard_robe_feet",
+    "wizards:wizard_robe_head",
+    "wizards:wizard_robe_legs"
+   ]
+  },
+  {
+   "key": "magic_20_eye_ledger",
+   "skill": {
+    "magic": 20
+   },
+   "level": 20,
+   "count": 1,
+   "items": [
+    "endrem:lost_eye"
+   ]
+  },
+  {
+   "key": "magic_20_medievalweapons",
+   "skill": {
+    "magic": 20
+   },
+   "level": 20,
+   "count": 5,
+   "items": [
+    "medievalweapons:copper_healing_staff",
+    "medievalweapons:golden_healing_staff",
+    "medievalweapons:iron_healing_staff",
+    "medievalweapons:stone_healing_staff",
+    "medievalweapons:wooden_healing_staff"
+   ]
+  },
+  {
+   "key": "magic_20_rpg_series",
+   "skill": {
+    "magic": 20
+   },
+   "level": 20,
+   "count": 16,
+   "items": [
+    "archers:spell_book_archer",
+    "archers:spell_scroll_archer",
+    "paladins:spell_book_paladin",
+    "paladins:spell_book_priest",
+    "paladins:spell_scroll_paladin",
+    "paladins:spell_scroll_priest",
+    "rogues:spell_book_rogue",
+    "rogues:spell_book_warrior",
+    "rogues:spell_scroll_rogue",
+    "rogues:spell_scroll_warrior",
+    "wizards:spell_book_arcane",
+    "wizards:spell_book_fire",
+    "wizards:spell_book_frost",
+    "wizards:spell_scroll_arcane",
+    "wizards:spell_scroll_fire",
+    "wizards:spell_scroll_frost"
+   ]
+  },
+  {
+   "key": "melee_20_epic_knights",
+   "skill": {
+    "melee": 20
+   },
+   "level": 20,
+   "count": 203,
+   "items": [
+    "magistuarmory:bronze_ahlspiess",
+    "magistuarmory:bronze_ahlspiess_blocking",
+    "magistuarmory:bronze_bastardsword",
+    "magistuarmory:bronze_bastardsword_blocking",
+    "magistuarmory:bronze_chainmorgenstern",
+    "magistuarmory:bronze_claymore",
+    "magistuarmory:bronze_claymore_blocking",
+    "magistuarmory:bronze_concavehalberd",
+    "magistuarmory:bronze_concavehalberd_blocking",
+    "magistuarmory:bronze_estoc",
+    "magistuarmory:bronze_estoc_blocking",
+    "magistuarmory:bronze_flamebladedsword",
+    "magistuarmory:bronze_flamebladedsword_blocking",
+    "magistuarmory:bronze_guisarme",
+    "magistuarmory:bronze_guisarme_blocking",
+    "magistuarmory:bronze_heavymace",
+    "magistuarmory:bronze_heavywarhammer",
+    "magistuarmory:bronze_katzbalger",
+    "magistuarmory:bronze_lochaberaxe",
+    "magistuarmory:bronze_lochaberaxe_blocking",
+    "magistuarmory:bronze_lucernhammer",
+    "magistuarmory:bronze_morgenstern",
+    "magistuarmory:bronze_pike",
+    "magistuarmory:bronze_ranseur",
+    "magistuarmory:bronze_ranseur_blocking",
+    "magistuarmory:bronze_shortsword",
+    "magistuarmory:bronze_stylet",
+    "magistuarmory:bronze_zweihander",
+    "magistuarmory:bronze_zweihander_blocking",
+    "magistuarmory:copper_ahlspiess",
+    "magistuarmory:copper_ahlspiess_blocking",
+    "magistuarmory:copper_bastardsword",
+    "magistuarmory:copper_bastardsword_blocking",
+    "magistuarmory:copper_chainmorgenstern",
+    "magistuarmory:copper_claymore",
+    "magistuarmory:copper_claymore_blocking",
+    "magistuarmory:copper_concavehalberd",
+    "magistuarmory:copper_concavehalberd_blocking",
+    "magistuarmory:copper_estoc",
+    "magistuarmory:copper_estoc_blocking",
+    "magistuarmory:copper_flamebladedsword",
+    "magistuarmory:copper_flamebladedsword_blocking",
+    "magistuarmory:copper_guisarme",
+    "magistuarmory:copper_guisarme_blocking",
+    "magistuarmory:copper_heavymace",
+    "magistuarmory:copper_heavywarhammer",
+    "magistuarmory:copper_katzbalger",
+    "magistuarmory:copper_lochaberaxe",
+    "magistuarmory:copper_lochaberaxe_blocking",
+    "magistuarmory:copper_lucernhammer",
+    "magistuarmory:copper_morgenstern",
+    "magistuarmory:copper_pike",
+    "magistuarmory:copper_ranseur",
+    "magistuarmory:copper_ranseur_blocking",
+    "magistuarmory:copper_shortsword",
+    "magistuarmory:copper_stylet",
+    "magistuarmory:copper_zweihander",
+    "magistuarmory:copper_zweihander_blocking",
+    "magistuarmory:iron_ahlspiess",
+    "magistuarmory:iron_ahlspiess_blocking",
+    "magistuarmory:iron_bastardsword",
+    "magistuarmory:iron_bastardsword_blocking",
+    "magistuarmory:iron_chainmorgenstern",
+    "magistuarmory:iron_claymore",
+    "magistuarmory:iron_claymore_blocking",
+    "magistuarmory:iron_concavehalberd",
+    "magistuarmory:iron_concavehalberd_blocking",
+    "magistuarmory:iron_estoc",
+    "magistuarmory:iron_estoc_blocking",
+    "magistuarmory:iron_flamebladedsword",
+    "magistuarmory:iron_flamebladedsword_blocking",
+    "magistuarmory:iron_guisarme",
+    "magistuarmory:iron_guisarme_blocking",
+    "magistuarmory:iron_heavymace",
+    "magistuarmory:iron_heavywarhammer",
+    "magistuarmory:iron_katzbalger",
+    "magistuarmory:iron_lochaberaxe",
+    "magistuarmory:iron_lochaberaxe_blocking",
+    "magistuarmory:iron_lucernhammer",
+    "magistuarmory:iron_morgenstern",
+    "magistuarmory:iron_pike",
+    "magistuarmory:iron_ranseur",
+    "magistuarmory:iron_ranseur_blocking",
+    "magistuarmory:iron_shortsword",
+    "magistuarmory:iron_stylet",
+    "magistuarmory:iron_zweihander",
+    "magistuarmory:iron_zweihander_blocking",
+    "magistuarmory:steel_ahlspiess",
+    "magistuarmory:steel_ahlspiess_blocking",
+    "magistuarmory:steel_bastardsword",
+    "magistuarmory:steel_bastardsword_blocking",
+    "magistuarmory:steel_chainmorgenstern",
+    "magistuarmory:steel_claymore",
+    "magistuarmory:steel_claymore_blocking",
+    "magistuarmory:steel_concavehalberd",
+    "magistuarmory:steel_concavehalberd_blocking",
+    "magistuarmory:steel_estoc",
+    "magistuarmory:steel_estoc_blocking",
+    "magistuarmory:steel_flamebladedsword",
+    "magistuarmory:steel_flamebladedsword_blocking",
+    "magistuarmory:steel_guisarme",
+    "magistuarmory:steel_guisarme_blocking",
+    "magistuarmory:steel_heavymace",
+    "magistuarmory:steel_heavywarhammer",
+    "magistuarmory:steel_katzbalger",
+    "magistuarmory:steel_lochaberaxe",
+    "magistuarmory:steel_lochaberaxe_blocking",
+    "magistuarmory:steel_lucernhammer",
+    "magistuarmory:steel_morgenstern",
+    "magistuarmory:steel_pike",
+    "magistuarmory:steel_ranseur",
+    "magistuarmory:steel_ranseur_blocking",
+    "magistuarmory:steel_shortsword",
+    "magistuarmory:steel_stylet",
+    "magistuarmory:steel_zweihander",
+    "magistuarmory:steel_zweihander_blocking",
+    "magistuarmory:stone_ahlspiess",
+    "magistuarmory:stone_ahlspiess_blocking",
+    "magistuarmory:stone_bastardsword",
+    "magistuarmory:stone_bastardsword_blocking",
+    "magistuarmory:stone_chainmorgenstern",
+    "magistuarmory:stone_claymore",
+    "magistuarmory:stone_claymore_blocking",
+    "magistuarmory:stone_concavehalberd",
+    "magistuarmory:stone_concavehalberd_blocking",
+    "magistuarmory:stone_estoc",
+    "magistuarmory:stone_estoc_blocking",
+    "magistuarmory:stone_flamebladedsword",
+    "magistuarmory:stone_flamebladedsword_blocking",
+    "magistuarmory:stone_guisarme",
+    "magistuarmory:stone_guisarme_blocking",
+    "magistuarmory:stone_heavymace",
+    "magistuarmory:stone_heavywarhammer",
+    "magistuarmory:stone_katzbalger",
+    "magistuarmory:stone_lochaberaxe",
+    "magistuarmory:stone_lochaberaxe_blocking",
+    "magistuarmory:stone_lucernhammer",
+    "magistuarmory:stone_morgenstern",
+    "magistuarmory:stone_pike",
+    "magistuarmory:stone_ranseur",
+    "magistuarmory:stone_ranseur_blocking",
+    "magistuarmory:stone_shortsword",
+    "magistuarmory:stone_stylet",
+    "magistuarmory:stone_zweihander",
+    "magistuarmory:stone_zweihander_blocking",
+    "magistuarmory:tin_ahlspiess",
+    "magistuarmory:tin_ahlspiess_blocking",
+    "magistuarmory:tin_bastardsword",
+    "magistuarmory:tin_bastardsword_blocking",
+    "magistuarmory:tin_chainmorgenstern",
+    "magistuarmory:tin_claymore",
+    "magistuarmory:tin_claymore_blocking",
+    "magistuarmory:tin_concavehalberd",
+    "magistuarmory:tin_concavehalberd_blocking",
+    "magistuarmory:tin_estoc",
+    "magistuarmory:tin_estoc_blocking",
+    "magistuarmory:tin_flamebladedsword",
+    "magistuarmory:tin_flamebladedsword_blocking",
+    "magistuarmory:tin_guisarme",
+    "magistuarmory:tin_guisarme_blocking",
+    "magistuarmory:tin_heavymace",
+    "magistuarmory:tin_heavywarhammer",
+    "magistuarmory:tin_katzbalger",
+    "magistuarmory:tin_lochaberaxe",
+    "magistuarmory:tin_lochaberaxe_blocking",
+    "magistuarmory:tin_lucernhammer",
+    "magistuarmory:tin_morgenstern",
+    "magistuarmory:tin_pike",
+    "magistuarmory:tin_ranseur",
+    "magistuarmory:tin_ranseur_blocking",
+    "magistuarmory:tin_shortsword",
+    "magistuarmory:tin_stylet",
+    "magistuarmory:tin_zweihander",
+    "magistuarmory:tin_zweihander_blocking",
+    "magistuarmory:wood_ahlspiess",
+    "magistuarmory:wood_ahlspiess_blocking",
+    "magistuarmory:wood_bastardsword",
+    "magistuarmory:wood_bastardsword_blocking",
+    "magistuarmory:wood_chainmorgenstern",
+    "magistuarmory:wood_claymore",
+    "magistuarmory:wood_claymore_blocking",
+    "magistuarmory:wood_concavehalberd",
+    "magistuarmory:wood_concavehalberd_blocking",
+    "magistuarmory:wood_estoc",
+    "magistuarmory:wood_estoc_blocking",
+    "magistuarmory:wood_flamebladedsword",
+    "magistuarmory:wood_flamebladedsword_blocking",
+    "magistuarmory:wood_guisarme",
+    "magistuarmory:wood_guisarme_blocking",
+    "magistuarmory:wood_heavymace",
+    "magistuarmory:wood_heavywarhammer",
+    "magistuarmory:wood_katzbalger",
+    "magistuarmory:wood_lochaberaxe",
+    "magistuarmory:wood_lochaberaxe_blocking",
+    "magistuarmory:wood_lucernhammer",
+    "magistuarmory:wood_morgenstern",
+    "magistuarmory:wood_pike",
+    "magistuarmory:wood_ranseur",
+    "magistuarmory:wood_ranseur_blocking",
+    "magistuarmory:wood_shortsword",
+    "magistuarmory:wood_stylet",
+    "magistuarmory:wood_zweihander",
+    "magistuarmory:wood_zweihander_blocking"
+   ]
+  },
+  {
+   "key": "melee_20_iceandfire",
+   "skill": {
+    "melee": 20
+   },
+   "level": 20,
+   "count": 2,
+   "items": [
+    "iceandfire_fabric:silver_axe",
+    "iceandfire_fabric:silver_sword"
+   ]
+  },
+  {
+   "key": "melee_20_medievalweapons",
+   "skill": {
+    "melee": 20
+   },
+   "level": 20,
+   "count": 55,
+   "items": [
+    "medievalweapons:copper_big_axe",
+    "medievalweapons:copper_dagger",
+    "medievalweapons:copper_francisca",
+    "medievalweapons:copper_javelin",
+    "medievalweapons:copper_lance",
+    "medievalweapons:copper_long_sword",
+    "medievalweapons:copper_mace",
+    "medievalweapons:copper_ninjato",
+    "medievalweapons:copper_rapier",
+    "medievalweapons:copper_sickle",
+    "medievalweapons:copper_small_axe",
+    "medievalweapons:golden_big_axe",
+    "medievalweapons:golden_dagger",
+    "medievalweapons:golden_francisca",
+    "medievalweapons:golden_javelin",
+    "medievalweapons:golden_lance",
+    "medievalweapons:golden_long_sword",
+    "medievalweapons:golden_mace",
+    "medievalweapons:golden_ninjato",
+    "medievalweapons:golden_rapier",
+    "medievalweapons:golden_sickle",
+    "medievalweapons:golden_small_axe",
+    "medievalweapons:iron_big_axe",
+    "medievalweapons:iron_dagger",
+    "medievalweapons:iron_francisca",
+    "medievalweapons:iron_javelin",
+    "medievalweapons:iron_lance",
+    "medievalweapons:iron_long_sword",
+    "medievalweapons:iron_mace",
+    "medievalweapons:iron_ninjato",
+    "medievalweapons:iron_rapier",
+    "medievalweapons:iron_sickle",
+    "medievalweapons:iron_small_axe",
+    "medievalweapons:stone_big_axe",
+    "medievalweapons:stone_dagger",
+    "medievalweapons:stone_francisca",
+    "medievalweapons:stone_javelin",
+    "medievalweapons:stone_lance",
+    "medievalweapons:stone_long_sword",
+    "medievalweapons:stone_mace",
+    "medievalweapons:stone_ninjato",
+    "medievalweapons:stone_rapier",
+    "medievalweapons:stone_sickle",
+    "medievalweapons:stone_small_axe",
+    "medievalweapons:wooden_big_axe",
+    "medievalweapons:wooden_dagger",
+    "medievalweapons:wooden_francisca",
+    "medievalweapons:wooden_javelin",
+    "medievalweapons:wooden_lance",
+    "medievalweapons:wooden_long_sword",
+    "medievalweapons:wooden_mace",
+    "medievalweapons:wooden_ninjato",
+    "medievalweapons:wooden_rapier",
+    "medievalweapons:wooden_sickle",
+    "medievalweapons:wooden_small_axe"
+   ]
+  },
+  {
+   "key": "mining_20_iceandfire",
+   "skill": {
+    "mining": 20
+   },
+   "level": 20,
+   "count": 3,
+   "items": [
+    "iceandfire_fabric:silver_hoe",
+    "iceandfire_fabric:silver_pickaxe",
+    "iceandfire_fabric:silver_shovel"
+   ]
+  },
+  {
+   "key": "archery_25_rpg_series",
+   "skill": {
+    "archery": 25
+   },
+   "level": 25,
+   "count": 8,
+   "items": [
+    "archers:auto_fire_hook",
+    "archers:composite_longbow",
+    "archers:crystal_longbow",
+    "archers:crystal_shortbow",
+    "archers:heavy_crossbow",
+    "archers:mechanic_shortbow",
+    "archers:rapid_crossbow",
+    "archers:royal_longbow"
+   ]
+  },
+  {
+   "key": "defense_25_epic_knights",
+   "skill": {
+    "defense": 25
+   },
+   "level": 25,
+   "count": 116,
+   "items": [
+    "magistuarmory:armet",
+    "magistuarmory:barbute",
+    "magistuarmory:bascinet",
+    "magistuarmory:brigandine_boots",
+    "magistuarmory:brigandine_chestplate",
+    "magistuarmory:buckler",
+    "magistuarmory:buckler_blocking",
+    "magistuarmory:ceremonial_boots",
+    "magistuarmory:ceremonial_chestplate",
+    "magistuarmory:ceremonialarmet",
+    "magistuarmory:coif",
+    "magistuarmory:corruptedroundshield",
+    "magistuarmory:corruptedroundshield_blocking",
+    "magistuarmory:crusader_boots",
+    "magistuarmory:crusader_chestplate",
+    "magistuarmory:crusader_leggings",
+    "magistuarmory:cuirassier_boots",
+    "magistuarmory:cuirassier_chestplate",
+    "magistuarmory:cuirassier_helmet",
+    "magistuarmory:cuirassier_leggings",
+    "magistuarmory:ellipticalshield",
+    "magistuarmory:ellipticalshield_blocking",
+    "magistuarmory:face_helmet",
+    "magistuarmory:gambeson_boots",
+    "magistuarmory:gambeson_chestplate",
+    "magistuarmory:gold_buckler",
+    "magistuarmory:gold_buckler_blocking",
+    "magistuarmory:gold_ellipticalshield",
+    "magistuarmory:gold_ellipticalshield_blocking",
+    "magistuarmory:gold_heatershield",
+    "magistuarmory:gold_heatershield_blocking",
+    "magistuarmory:gold_kiteshield",
+    "magistuarmory:gold_kiteshield_blocking",
+    "magistuarmory:gold_pavese",
+    "magistuarmory:gold_pavese_blocking",
+    "magistuarmory:gold_rondache",
+    "magistuarmory:gold_rondache_blocking",
+    "magistuarmory:gold_roundshield",
+    "magistuarmory:gold_roundshield_blocking",
+    "magistuarmory:gold_tartsche",
+    "magistuarmory:gold_tartsche_blocking",
+    "magistuarmory:gothic_boots",
+    "magistuarmory:gothic_chestplate",
+    "magistuarmory:gothic_leggings",
+    "magistuarmory:grand_bascinet",
+    "magistuarmory:greathelm",
+    "magistuarmory:halfarmor_chestplate",
+    "magistuarmory:heatershield",
+    "magistuarmory:heatershield_blocking",
+    "magistuarmory:jousting_boots",
+    "magistuarmory:jousting_chestplate",
+    "magistuarmory:jousting_leggings",
+    "magistuarmory:kastenbrust_boots",
+    "magistuarmory:kastenbrust_chestplate",
+    "magistuarmory:kastenbrust_leggings",
+    "magistuarmory:kettlehat",
+    "magistuarmory:kiteshield",
+    "magistuarmory:kiteshield_blocking",
+    "magistuarmory:knight_boots",
+    "magistuarmory:knight_chestplate",
+    "magistuarmory:knight_leggings",
+    "magistuarmory:lamellar_boots",
+    "magistuarmory:lamellar_chestplate",
+    "magistuarmory:lamellar_rows",
+    "magistuarmory:maximilian_boots",
+    "magistuarmory:maximilian_chestplate",
+    "magistuarmory:maximilian_helmet",
+    "magistuarmory:maximilian_leggings",
+    "magistuarmory:medieval_bag",
+    "magistuarmory:norman_helmet",
+    "magistuarmory:pantyhose",
+    "magistuarmory:pavese",
+    "magistuarmory:pavese_blocking",
+    "magistuarmory:platemail_boots",
+    "magistuarmory:platemail_chestplate",
+    "magistuarmory:platemail_leggings",
+    "magistuarmory:rondache",
+    "magistuarmory:rondache_blocking",
+    "magistuarmory:roundshield",
+    "magistuarmory:roundshield_blocking",
+    "magistuarmory:rustedbarbute",
+    "magistuarmory:rustedchainmail_boots",
+    "magistuarmory:rustedchainmail_chestplate",
+    "magistuarmory:rustedchainmail_helmet",
+    "magistuarmory:rustedchainmail_leggings",
+    "magistuarmory:rustedcrusader_boots",
+    "magistuarmory:rustedcrusader_chestplate",
+    "magistuarmory:rustedgreathelm",
+    "magistuarmory:rustedhalfarmor_chestplate",
+    "magistuarmory:rustedkettlehat",
+    "magistuarmory:rustednorman_helmet",
+    "magistuarmory:sallet",
+    "magistuarmory:shishak",
+    "magistuarmory:silver_buckler",
+    "magistuarmory:silver_buckler_blocking",
+    "magistuarmory:silver_ellipticalshield",
+    "magistuarmory:silver_ellipticalshield_blocking",
+    "magistuarmory:silver_heatershield",
+    "magistuarmory:silver_heatershield_blocking",
+    "magistuarmory:silver_kiteshield",
+    "magistuarmory:silver_kiteshield_blocking",
+    "magistuarmory:silver_pavese",
+    "magistuarmory:silver_pavese_blocking",
+    "magistuarmory:silver_rondache",
+    "magistuarmory:silver_rondache_blocking",
+    "magistuarmory:silver_roundshield",
+    "magistuarmory:silver_roundshield_blocking",
+    "magistuarmory:silver_tartsche",
+    "magistuarmory:silver_tartsche_blocking",
+    "magistuarmory:stechhelm",
+    "magistuarmory:tartsche",
+    "magistuarmory:tartsche_blocking",
+    "magistuarmory:wingedhussar_chestplate",
+    "magistuarmory:xivcenturyknight_boots",
+    "magistuarmory:xivcenturyknight_chestplate",
+    "magistuarmory:xivcenturyknight_leggings"
+   ]
+  },
+  {
+   "key": "defense_25_rpg_series",
+   "skill": {
+    "defense": 25
+   },
+   "level": 25,
+   "count": 3,
+   "items": [
+    "paladins:diamond_kite_shield",
+    "paladins:golden_kite_shield",
+    "paladins:iron_kite_shield"
+   ]
+  },
+  {
+   "key": "magic_25_jewelry",
+   "skill": {
+    "magic": 25
+   },
+   "level": 25,
+   "count": 18,
+   "items": [
+    "jewelry:citrine_necklace",
+    "jewelry:citrine_ring",
+    "jewelry:copper_ring",
+    "jewelry:diamond_necklace",
+    "jewelry:diamond_ring",
+    "jewelry:emerald_necklace",
+    "jewelry:gold_ring",
+    "jewelry:iron_ring",
+    "jewelry:jade_necklace",
+    "jewelry:jade_ring",
+    "jewelry:ruby_necklace",
+    "jewelry:ruby_ring",
+    "jewelry:sapphire_necklace",
+    "jewelry:sapphire_ring",
+    "jewelry:tanzanite_necklace",
+    "jewelry:tanzanite_ring",
+    "jewelry:topaz_necklace",
+    "jewelry:topaz_ring"
+   ]
+  },
+  {
+   "key": "magic_25_rpg_series",
+   "skill": {
+    "magic": 25
+   },
+   "level": 25,
+   "count": 22,
+   "items": [
+    "paladins:acolyte_wand",
+    "paladins:diamond_holy_staff",
+    "paladins:diamond_holy_wand",
+    "paladins:holy_staff",
+    "paladins:holy_wand",
+    "wizards:staff_arcane",
+    "wizards:staff_crystal_arcane",
+    "wizards:staff_fire",
+    "wizards:staff_frost",
+    "wizards:staff_netherite_arcane",
+    "wizards:staff_netherite_fire",
+    "wizards:staff_netherite_frost",
+    "wizards:staff_ruby_fire",
+    "wizards:staff_smaragdant_frost",
+    "wizards:staff_wizard",
+    "wizards:wand_arcane",
+    "wizards:wand_fire",
+    "wizards:wand_frost",
+    "wizards:wand_netherite_arcane",
+    "wizards:wand_netherite_fire",
+    "wizards:wand_netherite_frost",
+    "wizards:wand_novice"
+   ]
+  },
+  {
+   "key": "magic_25_runes",
+   "skill": {
+    "magic": 25
+   },
+   "level": 25,
+   "count": 8,
+   "items": [
+    "runes:fire_stone",
+    "runes:frost_stone",
+    "runes:healing_stone",
+    "runes:large_rune_pouch",
+    "runes:lightning_stone",
+    "runes:medium_rune_pouch",
+    "runes:small_rune_pouch",
+    "runes:soul_stone"
+   ]
+  },
+  {
+   "key": "melee_25_epic_knights",
+   "skill": {
+    "melee": 25
+   },
+   "level": 25,
+   "count": 71,
+   "items": [
+    "magistuarmory:barbedclub",
+    "magistuarmory:club",
+    "magistuarmory:gold_ahlspiess",
+    "magistuarmory:gold_ahlspiess_blocking",
+    "magistuarmory:gold_bastardsword",
+    "magistuarmory:gold_bastardsword_blocking",
+    "magistuarmory:gold_chainmorgenstern",
+    "magistuarmory:gold_claymore",
+    "magistuarmory:gold_claymore_blocking",
+    "magistuarmory:gold_concavehalberd",
+    "magistuarmory:gold_concavehalberd_blocking",
+    "magistuarmory:gold_estoc",
+    "magistuarmory:gold_estoc_blocking",
+    "magistuarmory:gold_flamebladedsword",
+    "magistuarmory:gold_flamebladedsword_blocking",
+    "magistuarmory:gold_guisarme",
+    "magistuarmory:gold_guisarme_blocking",
+    "magistuarmory:gold_heavymace",
+    "magistuarmory:gold_heavywarhammer",
+    "magistuarmory:gold_katzbalger",
+    "magistuarmory:gold_lochaberaxe",
+    "magistuarmory:gold_lochaberaxe_blocking",
+    "magistuarmory:gold_lucernhammer",
+    "magistuarmory:gold_morgenstern",
+    "magistuarmory:gold_pike",
+    "magistuarmory:gold_ranseur",
+    "magistuarmory:gold_ranseur_blocking",
+    "magistuarmory:gold_shortsword",
+    "magistuarmory:gold_stylet",
+    "magistuarmory:gold_zweihander",
+    "magistuarmory:gold_zweihander_blocking",
+    "magistuarmory:heavy_crossbow",
+    "magistuarmory:longbow",
+    "magistuarmory:messer_sword",
+    "magistuarmory:messer_sword_blocking",
+    "magistuarmory:noble_sword",
+    "magistuarmory:noble_sword_blocking",
+    "magistuarmory:pitchfork",
+    "magistuarmory:pole",
+    "magistuarmory:rusted_bastardsword",
+    "magistuarmory:rusted_bastardsword_blocking",
+    "magistuarmory:rusted_heavymace",
+    "magistuarmory:silver_ahlspiess",
+    "magistuarmory:silver_ahlspiess_blocking",
+    "magistuarmory:silver_bastardsword",
+    "magistuarmory:silver_bastardsword_blocking",
+    "magistuarmory:silver_chainmorgenstern",
+    "magistuarmory:silver_claymore",
+    "magistuarmory:silver_claymore_blocking",
+    "magistuarmory:silver_concavehalberd",
+    "magistuarmory:silver_concavehalberd_blocking",
+    "magistuarmory:silver_estoc",
+    "magistuarmory:silver_estoc_blocking",
+    "magistuarmory:silver_flamebladedsword",
+    "magistuarmory:silver_flamebladedsword_blocking",
+    "magistuarmory:silver_guisarme",
+    "magistuarmory:silver_guisarme_blocking",
+    "magistuarmory:silver_heavymace",
+    "magistuarmory:silver_heavywarhammer",
+    "magistuarmory:silver_katzbalger",
+    "magistuarmory:silver_lochaberaxe",
+    "magistuarmory:silver_lochaberaxe_blocking",
+    "magistuarmory:silver_lucernhammer",
+    "magistuarmory:silver_morgenstern",
+    "magistuarmory:silver_pike",
+    "magistuarmory:silver_ranseur",
+    "magistuarmory:silver_ranseur_blocking",
+    "magistuarmory:silver_shortsword",
+    "magistuarmory:silver_stylet",
+    "magistuarmory:silver_zweihander",
+    "magistuarmory:silver_zweihander_blocking"
+   ]
+  },
+  {
+   "key": "melee_25_rpg_series",
+   "skill": {
+    "melee": 25
+   },
+   "level": 25,
+   "count": 30,
+   "items": [
+    "archers:diamond_spear",
+    "archers:flint_spear",
+    "archers:golden_spear",
+    "archers:iron_spear",
+    "paladins:diamond_claymore",
+    "paladins:diamond_great_hammer",
+    "paladins:diamond_mace",
+    "paladins:golden_claymore",
+    "paladins:golden_great_hammer",
+    "paladins:golden_mace",
+    "paladins:iron_claymore",
+    "paladins:iron_great_hammer",
+    "paladins:iron_mace",
+    "paladins:stone_claymore",
+    "paladins:stone_great_hammer",
+    "paladins:wooden_great_hammer",
+    "rogues:diamond_dagger",
+    "rogues:diamond_double_axe",
+    "rogues:diamond_glaive",
+    "rogues:diamond_sickle",
+    "rogues:flint_dagger",
+    "rogues:golden_dagger",
+    "rogues:golden_double_axe",
+    "rogues:golden_glaive",
+    "rogues:golden_sickle",
+    "rogues:iron_dagger",
+    "rogues:iron_double_axe",
+    "rogues:iron_glaive",
+    "rogues:iron_sickle",
+    "rogues:stone_double_axe"
+   ]
+  },
+  {
+   "key": "archery_30_rpg_series",
+   "skill": {
+    "archery": 30
+   },
+   "level": 30,
+   "count": 9,
+   "items": [
+    "archers:aether_heavy_crossbow",
+    "archers:aether_longbow",
+    "archers:aether_rapid_crossbow",
+    "archers:netherite_heavy_crossbow",
+    "archers:netherite_longbow",
+    "archers:netherite_rapid_crossbow",
+    "archers:netherite_shortbow",
+    "archers:ruby_heavy_crossbow",
+    "archers:ruby_rapid_crossbow"
+   ]
+  },
+  {
+   "key": "defense_30_epic_knights",
+   "skill": {
+    "defense": 30
+   },
+   "level": 30,
+   "count": 16,
+   "items": [
+    "magistuarmory:diamond_buckler",
+    "magistuarmory:diamond_buckler_blocking",
+    "magistuarmory:diamond_ellipticalshield",
+    "magistuarmory:diamond_ellipticalshield_blocking",
+    "magistuarmory:diamond_heatershield",
+    "magistuarmory:diamond_heatershield_blocking",
+    "magistuarmory:diamond_kiteshield",
+    "magistuarmory:diamond_kiteshield_blocking",
+    "magistuarmory:diamond_pavese",
+    "magistuarmory:diamond_pavese_blocking",
+    "magistuarmory:diamond_rondache",
+    "magistuarmory:diamond_rondache_blocking",
+    "magistuarmory:diamond_roundshield",
+    "magistuarmory:diamond_roundshield_blocking",
+    "magistuarmory:diamond_tartsche",
+    "magistuarmory:diamond_tartsche_blocking"
+   ]
+  },
+  {
+   "key": "defense_30_iceandfire",
+   "skill": {
+    "defense": 30
+   },
+   "level": 30,
+   "count": 8,
+   "items": [
+    "iceandfire_fabric:myrmex_desert_boots",
+    "iceandfire_fabric:myrmex_desert_chestplate",
+    "iceandfire_fabric:myrmex_desert_helmet",
+    "iceandfire_fabric:myrmex_desert_leggings",
+    "iceandfire_fabric:myrmex_jungle_boots",
+    "iceandfire_fabric:myrmex_jungle_chestplate",
+    "iceandfire_fabric:myrmex_jungle_helmet",
+    "iceandfire_fabric:myrmex_jungle_leggings"
+   ]
+  },
+  {
+   "key": "defense_30_rpg_series",
+   "skill": {
+    "defense": 30
+   },
+   "level": 30,
+   "count": 4,
+   "items": [
+    "paladins:aeternium_kite_shield",
+    "paladins:aether_kite_shield",
+    "paladins:netherite_kite_shield",
+    "paladins:ruby_kite_shield"
+   ]
+  },
+  {
+   "key": "magic_30_iceandfire",
+   "skill": {
+    "magic": 30
+   },
+   "level": 30,
+   "count": 2,
+   "items": [
+    "iceandfire_fabric:myrmex_desert_staff",
+    "iceandfire_fabric:myrmex_jungle_staff"
+   ]
+  },
+  {
+   "key": "magic_30_medievalweapons",
+   "skill": {
+    "magic": 30
+   },
+   "level": 30,
+   "count": 1,
+   "items": [
+    "medievalweapons:diamond_healing_staff"
+   ]
+  },
+  {
+   "key": "magic_30_rpg_series",
+   "skill": {
+    "magic": 30
+   },
+   "level": 30,
+   "count": 5,
+   "items": [
+    "paladins:aether_holy_staff",
+    "paladins:netherite_holy_staff",
+    "paladins:netherite_holy_wand",
+    "paladins:ruby_holy_staff",
+    "wizards:aether_wizard_staff"
+   ]
+  },
+  {
+   "key": "melee_30_epic_knights",
+   "skill": {
+    "melee": 30
+   },
+   "level": 30,
+   "count": 29,
+   "items": [
+    "magistuarmory:diamond_ahlspiess",
+    "magistuarmory:diamond_ahlspiess_blocking",
+    "magistuarmory:diamond_bastardsword",
+    "magistuarmory:diamond_bastardsword_blocking",
+    "magistuarmory:diamond_chainmorgenstern",
+    "magistuarmory:diamond_claymore",
+    "magistuarmory:diamond_claymore_blocking",
+    "magistuarmory:diamond_concavehalberd",
+    "magistuarmory:diamond_concavehalberd_blocking",
+    "magistuarmory:diamond_estoc",
+    "magistuarmory:diamond_estoc_blocking",
+    "magistuarmory:diamond_flamebladedsword",
+    "magistuarmory:diamond_flamebladedsword_blocking",
+    "magistuarmory:diamond_guisarme",
+    "magistuarmory:diamond_guisarme_blocking",
+    "magistuarmory:diamond_heavymace",
+    "magistuarmory:diamond_heavywarhammer",
+    "magistuarmory:diamond_katzbalger",
+    "magistuarmory:diamond_lochaberaxe",
+    "magistuarmory:diamond_lochaberaxe_blocking",
+    "magistuarmory:diamond_lucernhammer",
+    "magistuarmory:diamond_morgenstern",
+    "magistuarmory:diamond_pike",
+    "magistuarmory:diamond_ranseur",
+    "magistuarmory:diamond_ranseur_blocking",
+    "magistuarmory:diamond_shortsword",
+    "magistuarmory:diamond_stylet",
+    "magistuarmory:diamond_zweihander",
+    "magistuarmory:diamond_zweihander_blocking"
+   ]
+  },
+  {
+   "key": "melee_30_iceandfire",
+   "skill": {
+    "melee": 30
+   },
+   "level": 30,
+   "count": 5,
+   "items": [
+    "iceandfire_fabric:amphithere_macuahuitl",
+    "iceandfire_fabric:myrmex_desert_axe",
+    "iceandfire_fabric:myrmex_desert_sword",
+    "iceandfire_fabric:myrmex_jungle_axe",
+    "iceandfire_fabric:myrmex_jungle_sword"
+   ]
+  },
+  {
+   "key": "melee_30_medievalweapons",
+   "skill": {
+    "melee": 30
+   },
+   "level": 30,
+   "count": 11,
+   "items": [
+    "medievalweapons:diamond_big_axe",
+    "medievalweapons:diamond_dagger",
+    "medievalweapons:diamond_francisca",
+    "medievalweapons:diamond_javelin",
+    "medievalweapons:diamond_lance",
+    "medievalweapons:diamond_long_sword",
+    "medievalweapons:diamond_mace",
+    "medievalweapons:diamond_ninjato",
+    "medievalweapons:diamond_rapier",
+    "medievalweapons:diamond_sickle",
+    "medievalweapons:diamond_small_axe"
+   ]
+  },
+  {
+   "key": "melee_30_rpg_series",
+   "skill": {
+    "melee": 30
+   },
+   "level": 30,
+   "count": 32,
+   "items": [
+    "archers:aeternium_spear",
+    "archers:aether_spear",
+    "archers:netherite_spear",
+    "archers:ruby_spear",
+    "paladins:aeternium_claymore",
+    "paladins:aeternium_great_hammer",
+    "paladins:aeternium_mace",
+    "paladins:aether_claymore",
+    "paladins:aether_great_hammer",
+    "paladins:aether_mace",
+    "paladins:netherite_claymore",
+    "paladins:netherite_great_hammer",
+    "paladins:netherite_mace",
+    "paladins:ruby_claymore",
+    "paladins:ruby_great_hammer",
+    "paladins:ruby_mace",
+    "rogues:aeternium_dagger",
+    "rogues:aeternium_double_axe",
+    "rogues:aeternium_glaive",
+    "rogues:aeternium_sickle",
+    "rogues:aether_dagger",
+    "rogues:aether_double_axe",
+    "rogues:aether_glaive",
+    "rogues:aether_sickle",
+    "rogues:netherite_dagger",
+    "rogues:netherite_double_axe",
+    "rogues:netherite_glaive",
+    "rogues:netherite_sickle",
+    "rogues:ruby_dagger",
+    "rogues:ruby_double_axe",
+    "rogues:ruby_glaive",
+    "rogues:ruby_sickle"
+   ]
+  },
+  {
+   "key": "mining_30_iceandfire",
+   "skill": {
+    "mining": 30
+   },
+   "level": 30,
+   "count": 6,
+   "items": [
+    "iceandfire_fabric:myrmex_desert_hoe",
+    "iceandfire_fabric:myrmex_desert_pickaxe",
+    "iceandfire_fabric:myrmex_desert_shovel",
+    "iceandfire_fabric:myrmex_jungle_hoe",
+    "iceandfire_fabric:myrmex_jungle_pickaxe",
+    "iceandfire_fabric:myrmex_jungle_shovel"
+   ]
+  },
+  {
+   "key": "defense_35_epic_knights",
+   "skill": {
+    "defense": 35
+   },
+   "level": 35,
+   "count": 16,
+   "items": [
+    "magistuarmory:netherite_buckler",
+    "magistuarmory:netherite_buckler_blocking",
+    "magistuarmory:netherite_ellipticalshield",
+    "magistuarmory:netherite_ellipticalshield_blocking",
+    "magistuarmory:netherite_heatershield",
+    "magistuarmory:netherite_heatershield_blocking",
+    "magistuarmory:netherite_kiteshield",
+    "magistuarmory:netherite_kiteshield_blocking",
+    "magistuarmory:netherite_pavese",
+    "magistuarmory:netherite_pavese_blocking",
+    "magistuarmory:netherite_rondache",
+    "magistuarmory:netherite_rondache_blocking",
+    "magistuarmory:netherite_roundshield",
+    "magistuarmory:netherite_roundshield_blocking",
+    "magistuarmory:netherite_tartsche",
+    "magistuarmory:netherite_tartsche_blocking"
+   ]
+  },
+  {
+   "key": "defense_35_gilded_netherite",
+   "skill": {
+    "defense": 35
+   },
+   "level": 35,
+   "count": 4,
+   "items": [
+    "adventurez:gilded_netherite_boots",
+    "adventurez:gilded_netherite_chestplate",
+    "adventurez:gilded_netherite_helmet",
+    "adventurez:gilded_netherite_leggings"
+   ]
+  },
+  {
+   "key": "defense_35_iceandfire",
+   "skill": {
+    "defense": 35
+   },
+   "level": 35,
+   "count": 40,
+   "items": [
+    "iceandfire_fabric:deathworm_red_boots",
+    "iceandfire_fabric:deathworm_red_chestplate",
+    "iceandfire_fabric:deathworm_red_helmet",
+    "iceandfire_fabric:deathworm_red_leggings",
+    "iceandfire_fabric:deathworm_white_boots",
+    "iceandfire_fabric:deathworm_white_chestplate",
+    "iceandfire_fabric:deathworm_white_helmet",
+    "iceandfire_fabric:deathworm_white_leggings",
+    "iceandfire_fabric:deathworm_yellow_boots",
+    "iceandfire_fabric:deathworm_yellow_chestplate",
+    "iceandfire_fabric:deathworm_yellow_helmet",
+    "iceandfire_fabric:deathworm_yellow_leggings",
+    "iceandfire_fabric:tide_blue_boots",
+    "iceandfire_fabric:tide_blue_chestplate",
+    "iceandfire_fabric:tide_blue_helmet",
+    "iceandfire_fabric:tide_blue_leggings",
+    "iceandfire_fabric:tide_bronze_boots",
+    "iceandfire_fabric:tide_bronze_chestplate",
+    "iceandfire_fabric:tide_bronze_helmet",
+    "iceandfire_fabric:tide_bronze_leggings",
+    "iceandfire_fabric:tide_deepblue_boots",
+    "iceandfire_fabric:tide_deepblue_chestplate",
+    "iceandfire_fabric:tide_deepblue_helmet",
+    "iceandfire_fabric:tide_deepblue_leggings",
+    "iceandfire_fabric:tide_green_boots",
+    "iceandfire_fabric:tide_green_chestplate",
+    "iceandfire_fabric:tide_green_helmet",
+    "iceandfire_fabric:tide_green_leggings",
+    "iceandfire_fabric:tide_purple_boots",
+    "iceandfire_fabric:tide_purple_chestplate",
+    "iceandfire_fabric:tide_purple_helmet",
+    "iceandfire_fabric:tide_purple_leggings",
+    "iceandfire_fabric:tide_red_boots",
+    "iceandfire_fabric:tide_red_chestplate",
+    "iceandfire_fabric:tide_red_helmet",
+    "iceandfire_fabric:tide_red_leggings",
+    "iceandfire_fabric:tide_teal_boots",
+    "iceandfire_fabric:tide_teal_chestplate",
+    "iceandfire_fabric:tide_teal_helmet",
+    "iceandfire_fabric:tide_teal_leggings"
+   ]
+  },
+  {
+   "key": "magic_35_jewelry",
+   "skill": {
+    "magic": 35
+   },
+   "level": 35,
+   "count": 32,
+   "items": [
+    "jewelry:netherite_citrine_necklace",
+    "jewelry:netherite_citrine_ring",
+    "jewelry:netherite_jade_necklace",
+    "jewelry:netherite_jade_ring",
+    "jewelry:netherite_ruby_necklace",
+    "jewelry:netherite_ruby_ring",
+    "jewelry:netherite_sapphire_necklace",
+    "jewelry:netherite_sapphire_ring",
+    "jewelry:netherite_tanzanite_necklace",
+    "jewelry:netherite_tanzanite_ring",
+    "jewelry:netherite_topaz_necklace",
+    "jewelry:netherite_topaz_ring",
+    "jewelry:unique_arcane_necklace",
+    "jewelry:unique_arcane_ring",
+    "jewelry:unique_archer_necklace",
+    "jewelry:unique_archer_ring",
+    "jewelry:unique_attack_necklace",
+    "jewelry:unique_attack_ring",
+    "jewelry:unique_crit_necklace",
+    "jewelry:unique_crit_ring",
+    "jewelry:unique_dex_necklace",
+    "jewelry:unique_dex_ring",
+    "jewelry:unique_fire_necklace",
+    "jewelry:unique_fire_ring",
+    "jewelry:unique_frost_necklace",
+    "jewelry:unique_frost_ring",
+    "jewelry:unique_healing_necklace",
+    "jewelry:unique_healing_ring",
+    "jewelry:unique_spell_necklace",
+    "jewelry:unique_spell_ring",
+    "jewelry:unique_tank_necklace",
+    "jewelry:unique_tank_ring"
+   ]
+  },
+  {
+   "key": "melee_35_gilded_netherite",
+   "skill": {
+    "melee": 35
+   },
+   "level": 35,
+   "count": 2,
+   "items": [
+    "adventurez:gilded_netherite_axe",
+    "adventurez:gilded_netherite_sword"
+   ]
+  },
+  {
+   "key": "melee_35_iceandfire",
+   "skill": {
+    "melee": 35
+   },
+   "level": 35,
+   "count": 2,
+   "items": [
+    "iceandfire_fabric:tide_trident",
+    "iceandfire_fabric:troll_weapon_axe"
+   ]
+  },
+  {
+   "key": "mining_35_gilded_netherite",
+   "skill": {
+    "mining": 35
+   },
+   "level": 35,
+   "count": 3,
+   "items": [
+    "adventurez:gilded_netherite_hoe",
+    "adventurez:gilded_netherite_pickaxe",
+    "adventurez:gilded_netherite_shovel"
+   ]
+  },
+  {
+   "key": "defense_40_advanced_netherite",
+   "skill": {
+    "defense": 40
+   },
+   "level": 40,
+   "count": 4,
+   "items": [
+    "advancednetherite:netherite_iron_boots",
+    "advancednetherite:netherite_iron_chestplate",
+    "advancednetherite:netherite_iron_helmet",
+    "advancednetherite:netherite_iron_leggings"
+   ]
+  },
+  {
+   "key": "defense_40_rpg_series",
+   "skill": {
+    "defense": 40
+   },
+   "level": 40,
+   "count": 32,
+   "items": [
+    "archers:netherite_ranger_armor_chest",
+    "archers:netherite_ranger_armor_feet",
+    "archers:netherite_ranger_armor_head",
+    "archers:netherite_ranger_armor_legs",
+    "paladins:netherite_crusader_armor_chest",
+    "paladins:netherite_crusader_armor_feet",
+    "paladins:netherite_crusader_armor_head",
+    "paladins:netherite_crusader_armor_legs",
+    "paladins:netherite_prior_robe_chest",
+    "paladins:netherite_prior_robe_feet",
+    "paladins:netherite_prior_robe_head",
+    "paladins:netherite_prior_robe_legs",
+    "rogues:netherite_assassin_armor_chest",
+    "rogues:netherite_assassin_armor_feet",
+    "rogues:netherite_assassin_armor_head",
+    "rogues:netherite_assassin_armor_legs",
+    "rogues:netherite_berserker_armor_chest",
+    "rogues:netherite_berserker_armor_feet",
+    "rogues:netherite_berserker_armor_head",
+    "rogues:netherite_berserker_armor_legs",
+    "wizards:netherite_arcane_robe_chest",
+    "wizards:netherite_arcane_robe_feet",
+    "wizards:netherite_arcane_robe_head",
+    "wizards:netherite_arcane_robe_legs",
+    "wizards:netherite_fire_robe_chest",
+    "wizards:netherite_fire_robe_feet",
+    "wizards:netherite_fire_robe_head",
+    "wizards:netherite_fire_robe_legs",
+    "wizards:netherite_frost_robe_chest",
+    "wizards:netherite_frost_robe_feet",
+    "wizards:netherite_frost_robe_head",
+    "wizards:netherite_frost_robe_legs"
+   ]
+  },
+  {
+   "key": "magic_40_iceandfire",
+   "skill": {
+    "magic": 40
+   },
+   "level": 40,
+   "count": 1,
+   "items": [
+    "iceandfire_fabric:dread_queen_staff"
+   ]
+  },
+  {
+   "key": "magic_40_medievalweapons",
+   "skill": {
+    "magic": 40
+   },
+   "level": 40,
+   "count": 2,
+   "items": [
+    "medievalweapons:netherite_healing_staff",
+    "medievalweapons:tidesinger_staff"
+   ]
+  },
+  {
+   "key": "melee_40_advanced_netherite",
+   "skill": {
+    "melee": 40
+   },
+   "level": 40,
+   "count": 3,
+   "items": [
+    "advancednetherite:netherite_iron_axe",
+    "advancednetherite:netherite_iron_spear",
+    "advancednetherite:netherite_iron_sword"
+   ]
+  },
+  {
+   "key": "melee_40_epic_knights",
+   "skill": {
+    "melee": 40
+   },
+   "level": 40,
+   "count": 29,
+   "items": [
+    "magistuarmory:netherite_ahlspiess",
+    "magistuarmory:netherite_ahlspiess_blocking",
+    "magistuarmory:netherite_bastardsword",
+    "magistuarmory:netherite_bastardsword_blocking",
+    "magistuarmory:netherite_chainmorgenstern",
+    "magistuarmory:netherite_claymore",
+    "magistuarmory:netherite_claymore_blocking",
+    "magistuarmory:netherite_concavehalberd",
+    "magistuarmory:netherite_concavehalberd_blocking",
+    "magistuarmory:netherite_estoc",
+    "magistuarmory:netherite_estoc_blocking",
+    "magistuarmory:netherite_flamebladedsword",
+    "magistuarmory:netherite_flamebladedsword_blocking",
+    "magistuarmory:netherite_guisarme",
+    "magistuarmory:netherite_guisarme_blocking",
+    "magistuarmory:netherite_heavymace",
+    "magistuarmory:netherite_heavywarhammer",
+    "magistuarmory:netherite_katzbalger",
+    "magistuarmory:netherite_lochaberaxe",
+    "magistuarmory:netherite_lochaberaxe_blocking",
+    "magistuarmory:netherite_lucernhammer",
+    "magistuarmory:netherite_morgenstern",
+    "magistuarmory:netherite_pike",
+    "magistuarmory:netherite_ranseur",
+    "magistuarmory:netherite_ranseur_blocking",
+    "magistuarmory:netherite_shortsword",
+    "magistuarmory:netherite_stylet",
+    "magistuarmory:netherite_zweihander",
+    "magistuarmory:netherite_zweihander_blocking"
+   ]
+  },
+  {
+   "key": "melee_40_iceandfire",
+   "skill": {
+    "melee": 40
+   },
+   "level": 40,
+   "count": 3,
+   "items": [
+    "iceandfire_fabric:dread_knight_sword",
+    "iceandfire_fabric:dread_queen_sword",
+    "iceandfire_fabric:dread_sword"
+   ]
+  },
+  {
+   "key": "melee_40_medievalweapons",
+   "skill": {
+    "melee": 40
+   },
+   "level": 40,
+   "count": 13,
+   "items": [
+    "medievalweapons:deathsinger_sword",
+    "medievalweapons:netherite_big_axe",
+    "medievalweapons:netherite_dagger",
+    "medievalweapons:netherite_francisca",
+    "medievalweapons:netherite_javelin",
+    "medievalweapons:netherite_lance",
+    "medievalweapons:netherite_long_sword",
+    "medievalweapons:netherite_mace",
+    "medievalweapons:netherite_ninjato",
+    "medievalweapons:netherite_rapier",
+    "medievalweapons:netherite_sickle",
+    "medievalweapons:netherite_small_axe",
+    "medievalweapons:thalleous_sword"
+   ]
+  },
+  {
+   "key": "mining_40_advanced_netherite",
+   "skill": {
+    "mining": 40
+   },
+   "level": 40,
+   "count": 3,
+   "items": [
+    "advancednetherite:netherite_iron_hoe",
+    "advancednetherite:netherite_iron_pickaxe",
+    "advancednetherite:netherite_iron_shovel"
+   ]
+  },
+  {
+   "key": "defense_45_advanced_netherite",
+   "skill": {
+    "defense": 45
+   },
+   "level": 45,
+   "count": 4,
+   "items": [
+    "advancednetherite:netherite_gold_boots",
+    "advancednetherite:netherite_gold_chestplate",
+    "advancednetherite:netherite_gold_helmet",
+    "advancednetherite:netherite_gold_leggings"
+   ]
+  },
+  {
+   "key": "defense_45_mythic_upgrades",
+   "skill": {
+    "defense": 45
+   },
+   "level": 45,
+   "count": 12,
+   "items": [
+    "mythicupgrades:ametrine_boots",
+    "mythicupgrades:ametrine_chestplate",
+    "mythicupgrades:ametrine_helmet",
+    "mythicupgrades:ametrine_leggings",
+    "mythicupgrades:citrine_boots",
+    "mythicupgrades:citrine_chestplate",
+    "mythicupgrades:citrine_helmet",
+    "mythicupgrades:citrine_leggings",
+    "mythicupgrades:topaz_boots",
+    "mythicupgrades:topaz_chestplate",
+    "mythicupgrades:topaz_helmet",
+    "mythicupgrades:topaz_leggings"
+   ]
+  },
+  {
+   "key": "melee_45_advanced_netherite",
+   "skill": {
+    "melee": 45
+   },
+   "level": 45,
+   "count": 3,
+   "items": [
+    "advancednetherite:netherite_gold_axe",
+    "advancednetherite:netherite_gold_spear",
+    "advancednetherite:netherite_gold_sword"
+   ]
+  },
+  {
+   "key": "melee_45_mythic_upgrades",
+   "skill": {
+    "melee": 45
+   },
+   "level": 45,
+   "count": 6,
+   "items": [
+    "mythicupgrades:ametrine_axe",
+    "mythicupgrades:ametrine_sword",
+    "mythicupgrades:citrine_axe",
+    "mythicupgrades:citrine_sword",
+    "mythicupgrades:topaz_axe",
+    "mythicupgrades:topaz_sword"
+   ]
+  },
+  {
+   "key": "mining_45_advanced_netherite",
+   "skill": {
+    "mining": 45
+   },
+   "level": 45,
+   "count": 3,
+   "items": [
+    "advancednetherite:netherite_gold_hoe",
+    "advancednetherite:netherite_gold_pickaxe",
+    "advancednetherite:netherite_gold_shovel"
+   ]
+  },
+  {
+   "key": "mining_45_mythic_upgrades",
+   "skill": {
+    "mining": 45
+   },
+   "level": 45,
+   "count": 9,
+   "items": [
+    "mythicupgrades:ametrine_hoe",
+    "mythicupgrades:ametrine_pickaxe",
+    "mythicupgrades:ametrine_shovel",
+    "mythicupgrades:citrine_hoe",
+    "mythicupgrades:citrine_pickaxe",
+    "mythicupgrades:citrine_shovel",
+    "mythicupgrades:topaz_hoe",
+    "mythicupgrades:topaz_pickaxe",
+    "mythicupgrades:topaz_shovel"
+   ]
+  },
+  {
+   "key": "defense_50_advanced_netherite",
+   "skill": {
+    "defense": 50
+   },
+   "level": 50,
+   "count": 4,
+   "items": [
+    "advancednetherite:netherite_emerald_boots",
+    "advancednetherite:netherite_emerald_chestplate",
+    "advancednetherite:netherite_emerald_helmet",
+    "advancednetherite:netherite_emerald_leggings"
+   ]
+  },
+  {
+   "key": "defense_50_mythic_upgrades",
+   "skill": {
+    "defense": 50
+   },
+   "level": 50,
+   "count": 8,
+   "items": [
+    "mythicupgrades:aquamarine_boots",
+    "mythicupgrades:aquamarine_chestplate",
+    "mythicupgrades:aquamarine_helmet",
+    "mythicupgrades:aquamarine_leggings",
+    "mythicupgrades:peridot_boots",
+    "mythicupgrades:peridot_chestplate",
+    "mythicupgrades:peridot_helmet",
+    "mythicupgrades:peridot_leggings"
+   ]
+  },
+  {
+   "key": "melee_50_advanced_netherite",
+   "skill": {
+    "melee": 50
+   },
+   "level": 50,
+   "count": 3,
+   "items": [
+    "advancednetherite:netherite_emerald_axe",
+    "advancednetherite:netherite_emerald_spear",
+    "advancednetherite:netherite_emerald_sword"
+   ]
+  },
+  {
+   "key": "melee_50_mythic_upgrades",
+   "skill": {
+    "melee": 50
+   },
+   "level": 50,
+   "count": 4,
+   "items": [
+    "mythicupgrades:aquamarine_axe",
+    "mythicupgrades:aquamarine_sword",
+    "mythicupgrades:peridot_axe",
+    "mythicupgrades:peridot_sword"
+   ]
+  },
+  {
+   "key": "mining_50_advanced_netherite",
+   "skill": {
+    "mining": 50
+   },
+   "level": 50,
+   "count": 3,
+   "items": [
+    "advancednetherite:netherite_emerald_hoe",
+    "advancednetherite:netherite_emerald_pickaxe",
+    "advancednetherite:netherite_emerald_shovel"
+   ]
+  },
+  {
+   "key": "mining_50_mythic_upgrades",
+   "skill": {
+    "mining": 50
+   },
+   "level": 50,
+   "count": 6,
+   "items": [
+    "mythicupgrades:aquamarine_hoe",
+    "mythicupgrades:aquamarine_pickaxe",
+    "mythicupgrades:aquamarine_shovel",
+    "mythicupgrades:peridot_hoe",
+    "mythicupgrades:peridot_pickaxe",
+    "mythicupgrades:peridot_shovel"
+   ]
+  },
+  {
+   "key": "defense_55_advanced_netherite",
+   "skill": {
+    "defense": 55
+   },
+   "level": 55,
+   "count": 4,
+   "items": [
+    "advancednetherite:netherite_diamond_boots",
+    "advancednetherite:netherite_diamond_chestplate",
+    "advancednetherite:netherite_diamond_helmet",
+    "advancednetherite:netherite_diamond_leggings"
+   ]
+  },
+  {
+   "key": "defense_55_mythic_upgrades",
+   "skill": {
+    "defense": 55
+   },
+   "level": 55,
+   "count": 12,
+   "items": [
+    "mythicupgrades:jade_boots",
+    "mythicupgrades:jade_chestplate",
+    "mythicupgrades:jade_helmet",
+    "mythicupgrades:jade_leggings",
+    "mythicupgrades:ruby_boots",
+    "mythicupgrades:ruby_chestplate",
+    "mythicupgrades:ruby_helmet",
+    "mythicupgrades:ruby_leggings",
+    "mythicupgrades:sapphire_boots",
+    "mythicupgrades:sapphire_chestplate",
+    "mythicupgrades:sapphire_helmet",
+    "mythicupgrades:sapphire_leggings"
+   ]
+  },
+  {
+   "key": "melee_55_advanced_netherite",
+   "skill": {
+    "melee": 55
+   },
+   "level": 55,
+   "count": 3,
+   "items": [
+    "advancednetherite:netherite_diamond_axe",
+    "advancednetherite:netherite_diamond_spear",
+    "advancednetherite:netherite_diamond_sword"
+   ]
+  },
+  {
+   "key": "melee_55_mythic_upgrades",
+   "skill": {
+    "melee": 55
+   },
+   "level": 55,
+   "count": 6,
+   "items": [
+    "mythicupgrades:jade_axe",
+    "mythicupgrades:jade_sword",
+    "mythicupgrades:ruby_axe",
+    "mythicupgrades:ruby_sword",
+    "mythicupgrades:sapphire_axe",
+    "mythicupgrades:sapphire_sword"
+   ]
+  },
+  {
+   "key": "mining_55_advanced_netherite",
+   "skill": {
+    "mining": 55
+   },
+   "level": 55,
+   "count": 3,
+   "items": [
+    "advancednetherite:netherite_diamond_hoe",
+    "advancednetherite:netherite_diamond_pickaxe",
+    "advancednetherite:netherite_diamond_shovel"
+   ]
+  },
+  {
+   "key": "mining_55_mythic_upgrades",
+   "skill": {
+    "mining": 55
+   },
+   "level": 55,
+   "count": 9,
+   "items": [
+    "mythicupgrades:jade_hoe",
+    "mythicupgrades:jade_pickaxe",
+    "mythicupgrades:jade_shovel",
+    "mythicupgrades:ruby_hoe",
+    "mythicupgrades:ruby_pickaxe",
+    "mythicupgrades:ruby_shovel",
+    "mythicupgrades:sapphire_hoe",
+    "mythicupgrades:sapphire_pickaxe",
+    "mythicupgrades:sapphire_shovel"
+   ]
+  },
+  {
+   "key": "archery_60_iceandfire",
+   "skill": {
+    "archery": 60
+   },
+   "level": 60,
+   "count": 1,
+   "items": [
+    "iceandfire_fabric:dragonbone_bow"
+   ]
+  },
+  {
+   "key": "defense_60_iceandfire",
+   "skill": {
+    "defense": 60
+   },
+   "level": 60,
+   "count": 52,
+   "items": [
+    "iceandfire_fabric:armor_amythest_boots",
+    "iceandfire_fabric:armor_amythest_chestplate",
+    "iceandfire_fabric:armor_amythest_helmet",
+    "iceandfire_fabric:armor_amythest_leggings",
+    "iceandfire_fabric:armor_black_boots",
+    "iceandfire_fabric:armor_black_chestplate",
+    "iceandfire_fabric:armor_black_helmet",
+    "iceandfire_fabric:armor_black_leggings",
+    "iceandfire_fabric:armor_blue_boots",
+    "iceandfire_fabric:armor_blue_chestplate",
+    "iceandfire_fabric:armor_blue_helmet",
+    "iceandfire_fabric:armor_blue_leggings",
+    "iceandfire_fabric:armor_bronze_boots",
+    "iceandfire_fabric:armor_bronze_chestplate",
+    "iceandfire_fabric:armor_bronze_helmet",
+    "iceandfire_fabric:armor_bronze_leggings",
+    "iceandfire_fabric:armor_copper_boots",
+    "iceandfire_fabric:armor_copper_chestplate",
+    "iceandfire_fabric:armor_copper_helmet",
+    "iceandfire_fabric:armor_copper_leggings",
+    "iceandfire_fabric:armor_electric_boots",
+    "iceandfire_fabric:armor_electric_chestplate",
+    "iceandfire_fabric:armor_electric_helmet",
+    "iceandfire_fabric:armor_electric_leggings",
+    "iceandfire_fabric:armor_gray_boots",
+    "iceandfire_fabric:armor_gray_chestplate",
+    "iceandfire_fabric:armor_gray_helmet",
+    "iceandfire_fabric:armor_gray_leggings",
+    "iceandfire_fabric:armor_green_boots",
+    "iceandfire_fabric:armor_green_chestplate",
+    "iceandfire_fabric:armor_green_helmet",
+    "iceandfire_fabric:armor_green_leggings",
+    "iceandfire_fabric:armor_red_boots",
+    "iceandfire_fabric:armor_red_chestplate",
+    "iceandfire_fabric:armor_red_helmet",
+    "iceandfire_fabric:armor_red_leggings",
+    "iceandfire_fabric:armor_sapphire_boots",
+    "iceandfire_fabric:armor_sapphire_chestplate",
+    "iceandfire_fabric:armor_sapphire_helmet",
+    "iceandfire_fabric:armor_sapphire_leggings",
+    "iceandfire_fabric:armor_silver_boots",
+    "iceandfire_fabric:armor_silver_chestplate",
+    "iceandfire_fabric:armor_silver_helmet",
+    "iceandfire_fabric:armor_silver_leggings",
+    "iceandfire_fabric:armor_silver_metal_boots",
+    "iceandfire_fabric:armor_silver_metal_chestplate",
+    "iceandfire_fabric:armor_silver_metal_helmet",
+    "iceandfire_fabric:armor_silver_metal_leggings",
+    "iceandfire_fabric:armor_white_boots",
+    "iceandfire_fabric:armor_white_chestplate",
+    "iceandfire_fabric:armor_white_helmet",
+    "iceandfire_fabric:armor_white_leggings"
+   ]
+  },
+  {
+   "key": "melee_60_iceandfire",
+   "skill": {
+    "melee": 60
+   },
+   "level": 60,
+   "count": 2,
+   "items": [
+    "iceandfire_fabric:dragonbone_axe",
+    "iceandfire_fabric:dragonbone_sword"
+   ]
+  },
+  {
+   "key": "mining_60_iceandfire",
+   "skill": {
+    "mining": 60
+   },
+   "level": 60,
+   "count": 3,
+   "items": [
+    "iceandfire_fabric:dragonbone_hoe",
+    "iceandfire_fabric:dragonbone_pickaxe",
+    "iceandfire_fabric:dragonbone_shovel"
+   ]
+  },
+  {
+   "key": "defense_65_iceandfire",
+   "skill": {
+    "defense": 65
+   },
+   "level": 65,
+   "count": 12,
+   "items": [
+    "iceandfire_fabric:dragonsteel_fire_boots",
+    "iceandfire_fabric:dragonsteel_fire_chestplate",
+    "iceandfire_fabric:dragonsteel_fire_helmet",
+    "iceandfire_fabric:dragonsteel_fire_leggings",
+    "iceandfire_fabric:dragonsteel_ice_boots",
+    "iceandfire_fabric:dragonsteel_ice_chestplate",
+    "iceandfire_fabric:dragonsteel_ice_helmet",
+    "iceandfire_fabric:dragonsteel_ice_leggings",
+    "iceandfire_fabric:dragonsteel_lightning_boots",
+    "iceandfire_fabric:dragonsteel_lightning_chestplate",
+    "iceandfire_fabric:dragonsteel_lightning_helmet",
+    "iceandfire_fabric:dragonsteel_lightning_leggings"
+   ]
+  },
+  {
+   "key": "melee_65_iceandfire",
+   "skill": {
+    "melee": 65
+   },
+   "level": 65,
+   "count": 6,
+   "items": [
+    "iceandfire_fabric:dragonsteel_fire_axe",
+    "iceandfire_fabric:dragonsteel_fire_sword",
+    "iceandfire_fabric:dragonsteel_ice_axe",
+    "iceandfire_fabric:dragonsteel_ice_sword",
+    "iceandfire_fabric:dragonsteel_lightning_axe",
+    "iceandfire_fabric:dragonsteel_lightning_sword"
+   ]
+  },
+  {
+   "key": "mining_65_iceandfire",
+   "skill": {
+    "mining": 65
+   },
+   "level": 65,
+   "count": 9,
+   "items": [
+    "iceandfire_fabric:dragonsteel_fire_hoe",
+    "iceandfire_fabric:dragonsteel_fire_pickaxe",
+    "iceandfire_fabric:dragonsteel_fire_shovel",
+    "iceandfire_fabric:dragonsteel_ice_hoe",
+    "iceandfire_fabric:dragonsteel_ice_pickaxe",
+    "iceandfire_fabric:dragonsteel_ice_shovel",
+    "iceandfire_fabric:dragonsteel_lightning_hoe",
+    "iceandfire_fabric:dragonsteel_lightning_pickaxe",
+    "iceandfire_fabric:dragonsteel_lightning_shovel"
+   ]
+  }
+ ]
+}

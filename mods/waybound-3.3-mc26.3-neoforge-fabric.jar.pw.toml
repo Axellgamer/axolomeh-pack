@@ -1,0 +1,13 @@
+name = "Waybound [Quests & Story]"
+filename = "waybound-3.3-mc26.3-neoforge-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e59cba5f7f10ea7c62d0a060da80e9f5298bd97d"
+url = "https://edge.forgecdn.net/files/10647/603/waybound-3.3-mc26.3-neoforge-fabric.jar"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10647603
+project-id = 1844249

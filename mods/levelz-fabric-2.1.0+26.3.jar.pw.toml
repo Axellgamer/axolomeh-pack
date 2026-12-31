@@ -1,0 +1,13 @@
+name = "LevelZ"
+filename = "levelz-fabric-2.1.0+26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "8c0d562591219ed5b789886031abccd10bcb5ca1beb42f4bdfdec4bd1326860f52940ef9af66e8c16df41db07d6583ba18262ce0d89513871703d44ee622e705"
+url = "https://cdn.modrinth.com/data/EFtixeiF/versions/N3O59ucj/levelz-fabric-2.1.0%2B26.3.jar"
+mode = "metadata:modrinth"
+
+[update.modrinth]
+mod-id = "EFtixeiF"
+version = "N3O59ucj"
