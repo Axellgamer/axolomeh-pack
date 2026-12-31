@@ -35,6 +35,7 @@ jobs:
             python3 tools/build_book.py
             echo STEP pack
             python3 tools/build_pack.py
+            mkdir -p docs
             echo STEP docs
             python3 tools/build_docs.py
             echo STEP check
@@ -53,6 +54,7 @@ jobs:
         if: success()
         run: |
           rm -rf assets_gz
+          rm -f build_failure.log
           git rm -q .github/workflows/unpack.yml
       - name: Commit
         if: success()
