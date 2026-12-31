@@ -16,24 +16,46 @@ jobs:
           cat assets_gz/_src.tar.gz.b64.part* | base64 -di | gunzip > /tmp/src.tar
           tar xf /tmp/src.tar -C .
       - name: Fetch mods and build
+        shell: bash
         run: |
-          set -e
-          cp tools/state/mr_resolved.json /tmp/mr_resolved.json
-          cp tools/state/cf_resolved.json /tmp/cf_resolved.json
-          python3 tools/fetch_mods.py
-          python3 tools/analyze_mods.py
-          python3 tools/build_index.py
-          unzip -p "/tmp/mods/levelz-fabric-2.1.0+26.3.jar" data/levelz/skill/default.json > /tmp/levelz-default-skill.json
-          python3 tools/build_data.py
-          python3 tools/build_book.py
-          python3 tools/build_pack.py
-          python3 tools/build_docs.py
-          python3 tools/pack_check.py --cache /tmp/mods
+          set -eo pipefail
+          (
+            cp tools/state/mr_resolved.json /tmp/mr_resolved.json
+            cp tools/state/cf_resolved.json /tmp/cf_resolved.json
+            echo STEP fetch
+            python3 tools/fetch_mods.py
+            echo STEP analyze
+            python3 tools/analyze_mods.py
+            echo STEP index
+            python3 tools/build_index.py
+            unzip -p "/tmp/mods/levelz-fabric-2.1.0+26.3.jar" data/levelz/skill/default.json > /tmp/levelz-default-skill.json
+            echo STEP data
+            python3 tools/build_data.py
+            echo STEP book
+            python3 tools/build_book.py
+            echo STEP pack
+            python3 tools/build_pack.py
+            echo STEP docs
+            python3 tools/build_docs.py
+            echo STEP check
+            python3 tools/pack_check.py --cache /tmp/mods
+          ) 2>&1 | tee /tmp/build.log
+      - name: Report failure
+        if: failure()
+        run: |
+          git config user.name "axolomeh-bot"
+          git config user.email "axolomeh-bot@users.noreply.github.com"
+          cp /tmp/build.log build_failure.log || echo no-log > build_failure.log
+          git add -f build_failure.log
+          git commit -m "CI failure log" || true
+          git push || true
       - name: Clean staging
+        if: success()
         run: |
           rm -rf assets_gz
           git rm -q .github/workflows/unpack.yml
       - name: Commit
+        if: success()
         run: |
           git config user.name "axolomeh-bot"
           git config user.email "axolomeh-bot@users.noreply.github.com"
@@ -41,6 +63,7 @@ jobs:
           git commit -m "Build axolomeh 1.0.0 pack files" || true
           git push
       - name: Upload release asset
+        if: success()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh release upload v1.0.0 dist/axolomeh-1.0.0.mrpack --clobber
