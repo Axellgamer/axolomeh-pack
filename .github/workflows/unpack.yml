@@ -13,7 +13,7 @@ jobs:
       - name: Decode source
         run: |
           set -e
-          cat assets_gz/_src.tar.gz.b64.part* | base64 -d | gunzip > /tmp/src.tar
+          cat assets_gz/_src.tar.gz.b64.part* | base64 -di | gunzip > /tmp/src.tar
           tar xf /tmp/src.tar -C .
       - name: Fetch mods and build
         run: |
@@ -38,7 +38,7 @@ jobs:
           git config user.name "axolomeh-bot"
           git config user.email "axolomeh-bot@users.noreply.github.com"
           git add -A
-          git commit -m "Build axolomeh 1.0.0 pack files"
+          git commit -m "Build axolomeh 1.0.0 pack files" || true
           git push
       - name: Upload release asset
         env:
